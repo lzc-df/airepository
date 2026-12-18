@@ -1,0 +1,11 @@
+# 本地工具状态与凭证（含 token，勿提交）
+.cosmic-state.json
+.cosmic-stores/
+ok-cosmic.json
+ok-cosmic.json.bak*
+ok-cosmic-knowledge.db*
+
+# 本地临时文件与构建产物
+.temp/
+build/
+.DS_Store
