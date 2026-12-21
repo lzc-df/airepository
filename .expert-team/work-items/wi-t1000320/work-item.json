@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000320",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "日志管理\n\n开发一个日志录入功能\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40363470117404672\",\"issueCode\":\"T1000320\",\"issueTaskId\":\"40363470159347712\",\"roundKey\":\"40363470146764800\",\"issueRevision\":3,\"title\":\"日志管理\",\"description\":\"开发一个日志录入功能\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "request": "日志管理\n\n开发一个日志录入功能\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40363470117404672\",\"issueCode\":\"T1000320\",\"issueTaskId\":\"40363470159347712\",\"roundKey\":\"40363470146764800\",\"issueRevision\":3,\"title\":\"日志管理\",\"description\":\"开发一个日志录入功能\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "issueId": "40363470117404672",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-21T09:10:12.956Z"
+}

@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:9fd58c04062ac71306c9430b1d5b9e9bd4fe47c2101562e38e2bf11a28cc8031",
+  "createdAt": "2026-12-21T09:20:54.430Z",
+  "timing": {
+    "startedAt": "2026-12-21T09:10:13.010Z",
+    "completedAt": "2026-12-21T09:20:54.430Z",
+    "durationMs": 641420
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000320/日志管理-PRD.md",
+      "bytes": 12871,
+      "sha256": "sha256:a0412a4a194a21a7940cbefdc2f67451ade6c404825d21ec43170bd6760e55eb",
+      "title": "日志管理"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:structure-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000320/repos/repo_8fc352649a143d4e/docs/wi-t1000320/日志管理-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:a0412a4a194a21a7940cbefdc2f67451ade6c404825d21ec43170bd6760e55eb",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:215f794939bb9798336b056f64f587d402bb73d7151749da3b6047d43ddb8603",
+        "revision": 1
+      }
+    }
+  ]
+}
