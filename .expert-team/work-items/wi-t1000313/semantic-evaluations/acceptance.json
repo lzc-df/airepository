@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "actionId": "acceptance",
+  "status": "passed",
+  "evaluatorId": "artifact.validation",
+  "evaluatorVersion": 1,
+  "sourceReceiptId": "acceptance:5",
+  "sourceArtifactSha256": "sha256:97a47fb6dd294dd7dd87c6ad3abaac178b260664785cd8fe4fbf72fa9943895c",
+  "validator": "tools/quality-report-validator.mjs",
+  "evaluatedAt": "2026-12-21T09:19:53.369Z"
+}

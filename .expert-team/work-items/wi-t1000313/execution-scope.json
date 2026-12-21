@@ -12,6 +12,12 @@
       "executionStageIds": [
         "app-build"
       ]
+    },
+    "ses_d684e2d75ffer1TmoLE2hqA4kG": {
+      "sessionId": "ses_d684e2d75ffer1TmoLE2hqA4kG",
+      "executionStageIds": [
+        "acceptance"
+      ]
     }
   }
 }

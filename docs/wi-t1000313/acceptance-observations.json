@@ -1,0 +1,75 @@
+{
+  "summary": "库存申请单运行态验收：AC-01、AC-02、AC-06、AC-07 通过；AC-03、AC-04、AC-05 因提交插件类未加载受阻；AC-08、AC-09、AC-10 未执行。",
+  "checks": [
+    {
+      "acceptanceId": "AC-01",
+      "status": "passed",
+      "action": "新增库存申请单 KCSQD202612210004，录入表头与物料明细后保存。",
+      "expected": "保存成功，单据记录生成并出现在列表中。",
+      "actual": "保存成功提示“保存成功。”，重开后表头与物料明细一致；列表回读显示 KCSQD202612210004。"
+    },
+    {
+      "acceptanceId": "AC-02",
+      "status": "passed",
+      "action": "将 KCSQD202612210001 的申请数量改为 0 后保存。",
+      "expected": "保存被拦截并提示“申请数量必须大于 0”。",
+      "actual": "页面提示“请填写物料明细第1行：申请数量。物料明细第1行，申请数量必须大于 0”，保存被拒绝，状态仍为暂存。"
+    },
+    {
+      "acceptanceId": "AC-03",
+      "status": "blocked",
+      "action": "在分录无有效物料行时点击提交。",
+      "expected": "提交被拦截并提示物料明细至少一行。",
+      "actual": "提交操作抛出 java.lang.ClassNotFoundException: kdec.ierp8.showcloud.showapp.KcsqdSubmitEntryCountValidator，无法执行插件校验。"
+    },
+    {
+      "acceptanceId": "AC-04",
+      "status": "blocked",
+      "action": "已保存单据 KCSQD202612210004 点击提交。",
+      "expected": "状态变为已提交，单据整体锁定不可编辑。",
+      "actual": "提交操作因插件类未加载抛出 ClassNotFoundException，状态仍为暂存。"
+    },
+    {
+      "acceptanceId": "AC-05",
+      "status": "blocked",
+      "action": "已提交单据点击审核，已提交或已审核单据点击删除。",
+      "expected": "审核后状态变为已审核且不可修改；已提交或已审核单据删除被拦截。",
+      "actual": "提交链路被插件类未加载阻断，无法进入已提交/已审核状态，审核与删除控制未执行。"
+    },
+    {
+      "acceptanceId": "AC-06",
+      "status": "passed",
+      "action": "在物料明细分录选择物料“笔记本”。",
+      "expected": "规格型号与计量单位自动带出且只读。",
+      "actual": "规格型号自动带出 m，计量单位自动带出 天，两字段 editable=false。"
+    },
+    {
+      "acceptanceId": "AC-07",
+      "status": "passed",
+      "action": "打开库存申请单列表并按单据编号查询。",
+      "expected": "仅命中符合条件的单据，并按创建时间降序显示。",
+      "actual": "列表显示 KCSQD202612210004（2026-12-21 17:10:27）在 KCSQD202612210001（2026-12-21 16:53:14）之前，创建时间降序；精确查询可命中 KCSQD202612210004。"
+    },
+    {
+      "acceptanceId": "AC-08",
+      "status": "not-run",
+      "action": "清空表头申请人、申请部门或申请日期后保存。",
+      "expected": "保存被拦截并逐项提示必填。",
+      "actual": "未取得稳定的保存拒绝回执；清空申请日期后页面弹出日期控件，未完成干净反例。"
+    },
+    {
+      "acceptanceId": "AC-09",
+      "status": "not-run",
+      "action": "分录两行选择同一物料且申请数量均大于 0 后保存。",
+      "expected": "保存成功，两行独立保留、数量逐行校验。",
+      "actual": "同物料多行场景未执行。"
+    },
+    {
+      "acceptanceId": "AC-10",
+      "status": "not-run",
+      "action": "使用重复单据编号保存。",
+      "expected": "保存被拦截并提示编号已存在。",
+      "actual": "单据编号重复保存场景未执行。"
+    }
+  ]
+}

@@ -10,6 +10,11 @@
       "startedAt": "2026-12-21T06:22:48.431Z",
       "completedAt": "2026-12-21T06:55:15.108Z",
       "durationMs": 1946677
+    },
+    "acceptance": {
+      "startedAt": "2026-12-21T09:19:01.125Z",
+      "completedAt": "2026-12-21T09:19:53.325Z",
+      "durationMs": 52200
     }
   }
 }
