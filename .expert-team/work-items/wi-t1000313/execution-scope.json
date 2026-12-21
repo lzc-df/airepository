@@ -6,6 +6,12 @@
       "executionStageIds": [
         "requirements"
       ]
+    },
+    "ses_d68bbb09affeYTqG6UPOespXxo": {
+      "sessionId": "ses_d68bbb09affeYTqG6UPOespXxo",
+      "executionStageIds": [
+        "app-build"
+      ]
     }
   }
 }

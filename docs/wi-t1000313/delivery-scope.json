@@ -1,0 +1,221 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "http://127.0.0.1:8881/ierp",
+  "accountId": "1565321489509515264",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000313/repos/repo_8fc352649a143d4e/app/kdec_kcywsys",
+    "appCode": "kdec_kcywsys",
+    "appName": "库存业务管理",
+    "appId": "6=6USTYQX6ES"
+  },
+  "forms": [
+    {
+      "formNumber": "kdec_kcsqd",
+      "formName": "库存申请单",
+      "previewUrl": "http://127.0.0.1:8881/ierp/?formId=kdec_kcsqd&aiv=b33e45a8",
+      "listUrl": "http://127.0.0.1:8881/ierp/?formId=bos_list&type=list&billFormId=kdec_kcsqd&aiv=b9e82d5a"
+    }
+  ],
+  "summarySha256": "sha256:88fe9de125e60bec670c72e7cc258238f0a72994b90c25f22f4b358a7c178660",
+  "environmentFile": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000313/repos/repo_8fc352649a143d4e/app/kdec_kcywsys/_runtime/test-environment.json",
+  "summary": "在应用“库存业务管理”下新建功能分组“库存管理”与单据“库存申请单”并发布菜单（库存业务管理→库存管理→库存申请单）。表头含申请人（默认当前登录用户）、申请部门、申请日期（默认当天）、申请用途、备注；物料明细分录选择物料后自动带出规格型号与计量单位且只读，申请数量按计量单位录入、必填且必须大于 0，另有需求日期与明细备注。保存与提交均执行表头/分录必填校验与数量校验，提交时插件校验物料明细至少一行且无未选择物料的行；沿用平台暂存→提交→审核状态流转、整单锁定与删除控制。列表支持单据编号、单据状态、申请人、申请部门、申请日期查询并按创建时间降序。功能权限控制已启用。以上均为配置回读与注册回读验证，业务运行验收尚未执行。",
+  "notes": [
+    "用户指定的 Java 源码目录（工程外 showapp 路径）超出本任务授权写范围，插件源码写入任务工程同包路径 src/main/java/kdec/ierp8/showcloud/showapp，阶段完成后由运行时封存发布",
+    "浏览器预览会话不可用（多次尝试无响应），AC-01–AC-10 的运行态自测全部未执行，验收项的运行行为尚未验证",
+    "提交校验插件已注册并回读，但运行态生效未验证（runtimeVerified=false）；如部署服务未热加载，需重启苍穹服务后生效",
+    "数据权限行规则（申请人默认仅可见本人单据）元数据命令无法表达，已登记待办义务（app/kdec_kcywsys/_runtime/java-obligations.json），需在权限方案中按角色配置",
+    "插件提示文案仅提供 zh_CN 资源条目，非中文语言沿用默认文案（评审发现 F2 延期）",
+    "Java 编译、单元测试、部署与 ERP 业务验收均未执行（默认源码+静态检查交付）"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-aa0fd03dd440"
+      },
+      {
+        "itemId": "F-86c9e90f0f97"
+      },
+      {
+        "itemId": "F-7ac5452cced1"
+      },
+      {
+        "itemId": "F-e22f98beffa2"
+      },
+      {
+        "itemId": "F-990c5c75da65"
+      },
+      {
+        "itemId": "F-1d582db61712"
+      },
+      {
+        "itemId": "F-0935cd02c0b5"
+      },
+      {
+        "itemId": "F-f765f2594138"
+      },
+      {
+        "itemId": "F-be07c8f0488f"
+      },
+      {
+        "itemId": "F-c4db9582aff0"
+      },
+      {
+        "itemId": "F-5377a872ab2b"
+      },
+      {
+        "itemId": "F-3ef590cfa4a9"
+      },
+      {
+        "itemId": "F-7ac5452cced134937b"
+      },
+      {
+        "itemId": "F-2abbd5e16dd6"
+      },
+      {
+        "itemId": "F-82c0fb3b7003"
+      },
+      {
+        "itemId": "R1"
+      },
+      {
+        "itemId": "R2"
+      },
+      {
+        "itemId": "R3"
+      },
+      {
+        "itemId": "R4"
+      },
+      {
+        "itemId": "R5"
+      },
+      {
+        "itemId": "R6"
+      },
+      {
+        "itemId": "D1"
+      },
+      {
+        "itemId": "D2"
+      },
+      {
+        "itemId": "D3"
+      },
+      {
+        "itemId": "D4"
+      }
+    ],
+    "remaining": [
+      {
+        "itemId": "F-16f817bde504",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-f460a578c9ff",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      }
+    ],
+    "verificationGaps": [
+      {
+        "itemId": "R1",
+        "reason": "表头必填拦截（保存）运行态未实测，仅必填配置回读证据",
+        "category": "verification"
+      },
+      {
+        "itemId": "R2",
+        "reason": "提交时“分录至少一行/物料非空”拦截未实测；插件已注册回读但运行态生效未验证",
+        "category": "verification"
+      },
+      {
+        "itemId": "R3",
+        "reason": "申请数量大于 0 的保存/提交运行态拦截未实测",
+        "category": "verification"
+      },
+      {
+        "itemId": "R4",
+        "reason": "选择物料带出规格型号/计量单位且只读的运行态行为未实测",
+        "category": "verification"
+      },
+      {
+        "itemId": "R5",
+        "reason": "提交后整单锁定、审核后不可修改的运行态行为未实测",
+        "category": "verification"
+      },
+      {
+        "itemId": "R6",
+        "reason": "单据编号重复保存的拦截未实测（沿用平台编号唯一性）",
+        "category": "verification"
+      },
+      {
+        "itemId": "D1",
+        "reason": "领用申请新增保存、提交、审核流转的运行态自测未执行（浏览器预览会话不可用），仅配置回读证据",
+        "category": "verification"
+      }
+    ],
+    "evidence": [
+      "app/kdec_kcywsys/_runtime/output/cosmic-build/261792774e35535b6bac3031fefe1a5cc7acb6b77c36fa4176c87ca9163f5652/run-result.json：kdec_kcsqd 单据、物料明细分录、物料带出规格型号/计量单位、列表列/快速搜索/过滤、布局全部回读验证",
+      "setProperties 回执（_runtime/kcsqd-props.json 批次）：申请人默认当前用户、申请日期默认当天、规格型号与计量单位全状态锁定、申请用途/备注/明细备注长度 200，7 项属性验证通过",
+      "ensureMustInputValidation（save/submit）与 ensureOperationValidation（save/submit，申请数量<=0 提示“申请数量必须大于 0”）回执验证",
+      "configureList 回执：列表按创建时间降序验证",
+      "addUnit 回执：功能分组“库存管理”创建并回读验证；addMenu/queryMenuTree 回执：菜单 库存业务管理→库存管理→库存申请单 路径验证，应用已处于启用状态（getApp 身份核对）",
+      "setPermissionControl 回执：库存申请单功能权限控制启用验证",
+      "src/main/java/kdec/ierp8/showcloud/showapp/KcsqdSubmitEntryCountValidator.java：静态检查通过（sourceHash aca37f72cbc6c2ee12113a235d2c0a2a6e513df3873ba73d1734f46c12d13ab4），独立评审已登记（rev-kcsqd-submit-validator-wi-t1000313，无阻塞发现，F1/F3 已修复、F2 延期）",
+      "register_plugins 回执（_runtime/plugin-registration/7f02a5328453495ebebc9a00adc902ec.json）：提交操作 OPERATION 插件注册回读 verifiedHere=true",
+      "dym_sync_background 回执：kdec_kcsqd.dym 与 kdec_kcsqd.zh_CN.dymx 同步成功（app/kdec_kcywsys/metadata/datamodel/8.0.12.0/main/kdec_kcywsys/metadata/）"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "库存申请单-PRD.md",
+    "sha256": "sha256:a3075cfa44941dab18e4a7e444c448bb0bc88e9f78418351433194b734567d0c",
+    "revision": 1,
+    "semanticHash": "sha256:b147882d3dd9b3303cc3e0ee139c482264f3d5a74c9a8c13709797806e358fbe",
+    "itemHashes": {
+      "F-aa0fd03dd440": "sha256:1de2255379b339a92813f293b4ec05bda907fe59c5727ab3c9c6f1d31401a1f9",
+      "F-86c9e90f0f97": "sha256:d11a50afcaaa4c0ec2d5a765ffcf6b7ad4a373b637ae74a8d0f2643faec08d94",
+      "F-7ac5452cced1": "sha256:797540f1984e1928ecb89b1eb338552ff3a5b4acb8785e9eb05a647bf9a57eac",
+      "F-e22f98beffa2": "sha256:cc16c256df586547cc54494d974f6a6804d602d941581cd4cdf18d226dde9195",
+      "F-990c5c75da65": "sha256:a9ddcc54792b1b3ccec4ccb9be76dad990056e7043c8f5587f3880e38c94d256",
+      "F-16f817bde504": "sha256:9571115a4166255e1e85b98cb08861df1334b40a43f441215a9678c41e2d98bd",
+      "F-1d582db61712": "sha256:28593a6f09972bcc6c8685fd3fd87c1367134e03a0398132f3f07bace51e33c2",
+      "F-0935cd02c0b5": "sha256:49f0b121f595c72a052a7ca6da473afe90b81a21f421c2d1d860eb6ac1dbd639",
+      "F-f460a578c9ff": "sha256:cde5dd1470f8061aec5b5f8737a9080546cabc8bf3530462876a91b282715e86",
+      "F-f765f2594138": "sha256:33186a31e5f23df34962ede988041a6bcf3a63d4c66c44d70d77a1faa6cd0ee1",
+      "F-be07c8f0488f": "sha256:b2ec31530d4ca2a72f12b16969a09566372d79eafe418fa344a9bc4314886885",
+      "F-c4db9582aff0": "sha256:8bcbfad6a07775f384810fd47612e304e4cb803c224347253dbf73e34faa7ad5",
+      "F-5377a872ab2b": "sha256:8eacf4e581d5a7461fc09cd0821d7667c96d5e9d9fd3c758dfbe9aabee4acd64",
+      "F-3ef590cfa4a9": "sha256:acc9e5159822a86eceb9673011980575898bb90c08ad4e13441c17f0048459b4",
+      "F-7ac5452cced134937b": "sha256:d3438a0bfcc9544415ef7e946a6acdb601eb77d0cb78d7b7c9ad69256a3e7f94",
+      "F-2abbd5e16dd6": "sha256:c9ee11c8ad1df8071d05b852adca4f52f1fbc348354c5a78e106aaea5bfbb381",
+      "F-82c0fb3b7003": "sha256:22bf8b139523a7e0aa2562fc9e3622481784525a0392947027ca711c4ae60c8c",
+      "R1": "sha256:67a164619d06c2383a192485cc8470f43d639123389e5d0e4fb2e21cc5b8e09b",
+      "R2": "sha256:d1973c021cfb8bc42a658f73ee8d054ed900f6a61ed66f87ce385eb3e715d1a8",
+      "R3": "sha256:4f816ab7a7d7d25585ae67d70d93745ead48f2e1d70c6fe31dc241d956725f6b",
+      "R4": "sha256:e4d0720c0b218c5ed22a1a31c2ffd8c130197371f51de6c2fc1346cd1a54994a",
+      "R5": "sha256:ec3ba9bb661b87a8e7fffe3ecce88f3aa363a6ec3bc8e1dc4c00ff2f8dc808db",
+      "R6": "sha256:42cf5aa1838927ac24c497966651a82e43c748c83e1f04476c053527450a8352",
+      "D1": "sha256:114ff1f0c9c1b7c2e623ecef34c7eff0386b0a972897dd15667b4569d3da190a",
+      "D2": "sha256:adae5bd3424fa833256fbaca8d279e033858b898320fe0370d0709aaa06d4620",
+      "D3": "sha256:d87de58c9d71731729ed08d0f93c8f8a3ee825ef9ad102b0ba8f0a2803728507",
+      "D4": "sha256:8613d45934435e6c0162c2fe420760fc70cc62732e475379ccff89f74e9f2816",
+      "D5": "sha256:e0a24cc69bc000ebd8775c6af848e4ac8da908cf7d24271db9008a8296fef965",
+      "D6": "sha256:834f26a613aaff72b2aa84e5aec5d05ce0e91191993e3bc31c81137ae88e9400",
+      "D7": "sha256:e63935f7958ee42c6a29440be82a75e830fa11660fef24070e4b56db3b38c6ba",
+      "D8": "sha256:baa41280aec96df0c577ba945db917929149eeb182ccc31123b7423c2b0b25f2",
+      "D9": "sha256:605351aa4a6b1ac900cb67e06d46b22a0d9efb11d862c6625e0390a46b52f580",
+      "AC-01": "sha256:b6109c584dae7be7b0c40490be5f1d831720b9b2f40813863b38d54ea41df107",
+      "AC-02": "sha256:875fa02cd424e388a8b00f79974db616794e964b263f62bc970caf468ae889de",
+      "AC-03": "sha256:40a8e8b0906c96127f5b00cb56f42292291b828c46cfa47bae7f2dcbed16a3a5",
+      "AC-04": "sha256:ac66ae173a778c92184e6ded49b175abd470e9266a3ef884ab7ab1288b235a5e",
+      "AC-05": "sha256:174d649c5802832727ae83dbeb203a546afe5449d8be35edd7bf5d0c8038f0f0",
+      "AC-06": "sha256:3cf026a2f479183f765a01a277a3fd329c29a3f34c7a684d55d4c2782aa96f2e",
+      "AC-07": "sha256:4da4a240325b36a2c05dc8a5427147c1149094c17b5ad83cf489632fa49076c3",
+      "AC-08": "sha256:439205545d64f3c55382325cb0a5a2cd448801106e2023e77bed981c1ca4b457",
+      "AC-09": "sha256:d30d8a35d9f1c0d0a009d26e57f8f5685c10e6305ac2499b46d2c99e74270de3",
+      "AC-10": "sha256:404545ab5c67511e65f4ae88ecf8840f94a86e4d0d058f437629418ec7217f10"
+    },
+    "sourceContentHash": "sha256:a3075cfa44941dab18e4a7e444c448bb0bc88e9f78418351433194b734567d0c"
+  }
+}

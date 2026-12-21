@@ -3,7 +3,7 @@
   "specId": "cosmic-development-spec",
   "specRevision": 19,
   "state": "requirements_ready",
-  "revision": 1,
+  "revision": 3,
   "completedActions": [
     "requirements"
   ],
@@ -11,5 +11,23 @@
   "scenarioId": "feature",
   "graphRevision": 17,
   "graphHash": "sha256:fb2014a2e8ca2a5651ae1065ad6314a311ea3e9594f39eb8b7c16f7b1a0df8f5",
-  "updatedAt": "2026-12-21T02:05:02.388Z"
+  "updatedAt": "2026-12-21T07:34:02.728Z",
+  "stageRevision": {
+    "actionId": "app-build",
+    "feedback": "用户要求在当前 app-build 阶段内补跑浏览器自测：此前浏览器预览会话不可用导致运行态自测全部未执行（已记为待验证项），现预览浏览器已恢复响应、登录页可正常打开，请在同一阶段范围内重新执行该轮自测并更新验证记录",
+    "round": 1,
+    "review": {
+      "sessionId": "ses_d68bbb09affeYTqG6UPOespXxo",
+      "workItemId": "wi-t1000313",
+      "projectId": "39257132909993984",
+      "issueTaskId": "40251947667685376",
+      "status": "review",
+      "revision": 4,
+      "stageIds": [
+        "app-build"
+      ]
+    },
+    "previousReceiptId": "app-build:2"
+  },
+  "approvals": []
 }

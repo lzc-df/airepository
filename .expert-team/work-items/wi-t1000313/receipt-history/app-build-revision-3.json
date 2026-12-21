@@ -1,0 +1,112 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:e6556171f3d2a58e1eda9d8159931b346774b65951a71c5b892766e45dd8b3fc",
+  "createdAt": "2026-12-21T06:55:15.109Z",
+  "timing": {
+    "startedAt": "2026-12-21T06:22:48.431Z",
+    "completedAt": "2026-12-21T06:55:15.108Z",
+    "durationMs": 1946677
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000313/delivery-summary.md",
+      "bytes": 4761,
+      "sha256": "sha256:88fe9de125e60bec670c72e7cc258238f0a72994b90c25f22f4b358a7c178660",
+      "title": "库存业务管理 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "form-created-kdec_kcsqd",
+      "status": "passed"
+    },
+    {
+      "checkId": "carry-and-readonly-configured",
+      "status": "passed"
+    },
+    {
+      "checkId": "validations-save-submit-configured",
+      "status": "passed"
+    },
+    {
+      "checkId": "defaults-configured",
+      "status": "passed"
+    },
+    {
+      "checkId": "list-sort-and-filters-configured",
+      "status": "passed"
+    },
+    {
+      "checkId": "menu-published",
+      "status": "passed"
+    },
+    {
+      "checkId": "permission-control-enabled",
+      "status": "passed"
+    },
+    {
+      "checkId": "plugin-static-check",
+      "status": "passed"
+    },
+    {
+      "checkId": "plugin-independent-review",
+      "status": "passed"
+    },
+    {
+      "checkId": "plugin-registration-readback",
+      "status": "passed"
+    },
+    {
+      "checkId": "dym-source-sync",
+      "status": "passed"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-01",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-02",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-03",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-04",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-05",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-06",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-07",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-08",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-09",
+      "status": "not-run"
+    },
+    {
+      "checkId": "runtime-acceptance-AC-10",
+      "status": "not-run"
+    }
+  ]
+}

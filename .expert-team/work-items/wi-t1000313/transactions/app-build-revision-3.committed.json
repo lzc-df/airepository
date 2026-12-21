@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 2,
+  "operation": "revise-stage",
+  "transactionId": "app-build-revision-3",
+  "expectedRevision": 2,
+  "expectedStateHash": "sha256:d6573ea7807465443303644b26058a6141516e7974efc499c04ce874826c050d",
+  "expectedReceiptHash": "sha256:080eb33bc904f35c0960b624057a08066d8e3f8d733fb4e96629d2a029aa879c",
+  "previousReceipt": {
+    "schemaVersion": 2,
+    "receiptId": "app-build:2",
+    "receiptType": "cosmic-app-build",
+    "specId": "cosmic-development-spec",
+    "graphRevision": 17,
+    "actionId": "app-build",
+    "inputRevision": 1,
+    "stateVersion": 2,
+    "outcome": "passed",
+    "contentHash": "sha256:e6556171f3d2a58e1eda9d8159931b346774b65951a71c5b892766e45dd8b3fc",
+    "createdAt": "2026-12-21T06:55:15.109Z",
+    "timing": {
+      "startedAt": "2026-12-21T06:22:48.431Z",
+      "completedAt": "2026-12-21T06:55:15.108Z",
+      "durationMs": 1946677
+    },
+    "artifacts": [
+      {
+        "path": "docs/wi-t1000313/delivery-summary.md",
+        "bytes": 4761,
+        "sha256": "sha256:88fe9de125e60bec670c72e7cc258238f0a72994b90c25f22f4b358a7c178660",
+        "title": "库存业务管理 — 开发摘要"
+      }
+    ],
+    "verification": [
+      {
+        "checkId": "form-created-kdec_kcsqd",
+        "status": "passed"
+      },
+      {
+        "checkId": "carry-and-readonly-configured",
+        "status": "passed"
+      },
+      {
+        "checkId": "validations-save-submit-configured",
+        "status": "passed"
+      },
+      {
+        "checkId": "defaults-configured",
+        "status": "passed"
+      },
+      {
+        "checkId": "list-sort-and-filters-configured",
+        "status": "passed"
+      },
+      {
+        "checkId": "menu-published",
+        "status": "passed"
+      },
+      {
+        "checkId": "permission-control-enabled",
+        "status": "passed"
+      },
+      {
+        "checkId": "plugin-static-check",
+        "status": "passed"
+      },
+      {
+        "checkId": "plugin-independent-review",
+        "status": "passed"
+      },
+      {
+        "checkId": "plugin-registration-readback",
+        "status": "passed"
+      },
+      {
+        "checkId": "dym-source-sync",
+        "status": "passed"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-01",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-02",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-03",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-04",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-05",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-06",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-07",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-08",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-09",
+        "status": "not-run"
+      },
+      {
+        "checkId": "runtime-acceptance-AC-10",
+        "status": "not-run"
+      }
+    ]
+  },
+  "receiptRelativePath": "receipts/app-build.json",
+  "nextState": {
+    "schemaVersion": 2,
+    "specId": "cosmic-development-spec",
+    "specRevision": 19,
+    "state": "requirements_ready",
+    "revision": 3,
+    "completedActions": [
+      "requirements"
+    ],
+    "blockers": [],
+    "scenarioId": "feature",
+    "graphRevision": 17,
+    "graphHash": "sha256:fb2014a2e8ca2a5651ae1065ad6314a311ea3e9594f39eb8b7c16f7b1a0df8f5",
+    "updatedAt": "2026-12-21T07:34:02.728Z",
+    "stageRevision": {
+      "actionId": "app-build",
+      "feedback": "用户要求在当前 app-build 阶段内补跑浏览器自测：此前浏览器预览会话不可用导致运行态自测全部未执行（已记为待验证项），现预览浏览器已恢复响应、登录页可正常打开，请在同一阶段范围内重新执行该轮自测并更新验证记录",
+      "round": 1,
+      "review": {
+        "sessionId": "ses_d68bbb09affeYTqG6UPOespXxo",
+        "workItemId": "wi-t1000313",
+        "projectId": "39257132909993984",
+        "issueTaskId": "40251947667685376",
+        "status": "review",
+        "revision": 4,
+        "stageIds": [
+          "app-build"
+        ]
+      },
+      "previousReceiptId": "app-build:2"
+    },
+    "approvals": []
+  },
+  "nextStateHash": "sha256:c74c7b0e479afe876fb46eb23fc11ff730fd1683679c1a43007f12bb0cbcbbfc",
+  "createdAt": "2026-12-21T07:34:02.728Z",
+  "committedAt": "2026-12-21T07:34:02.730Z"
+}

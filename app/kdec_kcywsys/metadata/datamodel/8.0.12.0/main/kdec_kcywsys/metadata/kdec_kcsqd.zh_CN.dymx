@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=6VA7IDVB18</MasterId>
+  <Id>6=6VA7IDVB18</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdec_kcsqd</Number>
+      <PkId>6=6WUHYTKLMO</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>库存申请单</Name>
+      <Id>6=6VA7IDVB18</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdec_kcsqd</Number>
+      <PkId>6=6WUI2=I3O6</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>库存申请单</Name>
+      <Id>6=6VA7IDVB18</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1797835434258</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>
