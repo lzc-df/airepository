@@ -1,0 +1,162 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "http://127.0.0.1:8881/ierp",
+  "accountId": "1565321489509515264",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000320/repos/repo_8fc352649a143d4e/app/kdec_tsg",
+    "appCode": "kdec_tsg",
+    "appName": "图书馆应用",
+    "appId": "69YYG=S9K5ZB"
+  },
+  "forms": [
+    {
+      "formNumber": "kdec_worklog",
+      "formName": "工作日志单",
+      "previewUrl": "http://127.0.0.1:8881/ierp/?formId=kdec_worklog&aiv=17986ac7",
+      "listUrl": "http://127.0.0.1:8881/ierp/?formId=bos_list&type=list&billFormId=kdec_worklog&aiv=7ee720e5"
+    }
+  ],
+  "summarySha256": "sha256:c8bfa3e7c5a515bce3b43660000f94c4082fc596c6348326be8de8b16b1da76b",
+  "environmentFile": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000320/repos/repo_8fc352649a143d4e/app/kdec_tsg/_runtime/test-environment.json",
+  "summary": "已在图书馆应用的“日志管理”功能分组下交付“工作日志单”。单据字段：日志日期（新增时默认当天）、日志类型（日常工作/会议/出差/其他）、标题、内容、填报人（默认当前登录用户），单据编号手工录入。支持平台标准流程：暂存、提交、审核，审核后整单锁定不可编辑。列表显示单据编号、日志日期、填报人、日志类型、标题、单据状态，可按日志日期区间、日志类型、填报人过滤并按标题关键字模糊搜索，默认按日志日期降序。保存与提交环节均会拦截与已有单据重复的单据编号。开发自测已在本地轻量级环境中按 AC-01 至 AC-10 逐项执行并通过：默认值随保存持久化、必填未录齐时提交被逐项提示、提交/审核状态流转、列表降序与四类查询过滤、已审核单据锁定、重复编号在保存与提交时均被拦截。以上为开发自测证据，独立业务验收尚未执行。",
+  "notes": [
+    "保存环节的单据编号唯一性拦截按用户决定采用平台“组合字段唯一性校验”规则配置到保存操作实现，未采用 Java 插件方案。",
+    "列表显示列按需求收窄为六列，隐藏了模板默认的“内容”列。"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-810f2029fa2d"
+      },
+      {
+        "itemId": "F-9e5f1e1d3b8c"
+      },
+      {
+        "itemId": "F-55e93786817f"
+      },
+      {
+        "itemId": "F-df14d4ad29f1"
+      },
+      {
+        "itemId": "F-59ee793cecd6"
+      },
+      {
+        "itemId": "F-5c7184bc9b12d9eb79"
+      },
+      {
+        "itemId": "F-df14d4ad29f19cca6a"
+      },
+      {
+        "itemId": "F-9e5f1e1d3b8cc198bc"
+      },
+      {
+        "itemId": "F-37c1fe381414"
+      },
+      {
+        "itemId": "F-f4ebc49c6fc9"
+      },
+      {
+        "itemId": "R1"
+      },
+      {
+        "itemId": "R2"
+      },
+      {
+        "itemId": "R3"
+      },
+      {
+        "itemId": "R4"
+      },
+      {
+        "itemId": "D1"
+      },
+      {
+        "itemId": "D2"
+      },
+      {
+        "itemId": "D3"
+      },
+      {
+        "itemId": "D4"
+      },
+      {
+        "itemId": "D5"
+      },
+      {
+        "itemId": "D6"
+      }
+    ],
+    "remaining": [
+      {
+        "itemId": "F-5c7184bc9b12",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "澄清",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      },
+      {
+        "itemId": "澄清-2",
+        "reason": "Business decision remains unresolved",
+        "category": "decision"
+      }
+    ],
+    "evidence": [
+      "app/kdec_tsg/_runtime/output/cosmic-build/4e1ce70b336f015ee7c038da63174993a0035dcdfe682d47f2a3975c9896d5da/run-result.json",
+      "app/kdec_tsg/_runtime/wi-t1000320-logdate-default-readback.json",
+      "app/kdec_tsg/_runtime/wi-t1000320-reporter-default-readback.json",
+      "app/kdec_tsg/_runtime/list-result-da45012e5c994ddc81cf46c2b5b60b31.json",
+      "app/kdec_tsg/_runtime/wi-t1000320-save-op-readback.json"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "日志管理-PRD.md",
+    "sha256": "sha256:a0412a4a194a21a7940cbefdc2f67451ade6c404825d21ec43170bd6760e55eb",
+    "revision": 1,
+    "semanticHash": "sha256:906d4af9fdcd6e5e9c9eaee584a3a6e142a39a269915af232104d0716a2fc71d",
+    "itemHashes": {
+      "F-810f2029fa2d": "sha256:baf33bab813eaaf3a12797855f03250a4a28d499ff259d0f66d7e4e828420d63",
+      "F-5c7184bc9b12": "sha256:05be70ead6c91a3c67e5c24f08a41b8b6c03eb81d4065d454b19e1a775fc20f4",
+      "F-9e5f1e1d3b8c": "sha256:36e8520405e51f52e4ca00f3edaf1e29a9a5c15f6249d57e6d8e09b3176a69dd",
+      "F-55e93786817f": "sha256:e290be61c92f155e30d4a59acde2618f59b762155f0eb897683657ba0569b99a",
+      "F-df14d4ad29f1": "sha256:f7e25f26c98dd43c4eee65547f31fb7db3800d8f15163ac91df819437f455184",
+      "F-59ee793cecd6": "sha256:948a83240c135d57aa1011fa2eb68a8d7361ac2c5953d6f23e29b85528490b2b",
+      "F-5c7184bc9b12d9eb79": "sha256:4da38b34fae8dbda50712b7940fa4681f74366d3df8d620b54271ec1e7f37cac",
+      "F-df14d4ad29f19cca6a": "sha256:8c92eea6b5c564e662eb90745e58cbcc91932d30619fbc860c67efb41d52fd95",
+      "F-9e5f1e1d3b8cc198bc": "sha256:083a21db30d477c3e71d337b844445999ac7bda57aad409742731659b3d3e2c2",
+      "F-37c1fe381414": "sha256:62b9fd9ebf898b124c64080c938e9adcd727921a481473e88976a01a97cc4157",
+      "F-f4ebc49c6fc9": "sha256:0b76ca6bc81d1581d7c80b98e5bfde20e563522fc84fc21671f12f2e0cf30db3",
+      "R1": "sha256:18c96d5d11b1f0fb4db0033073a89d7e8acc9bfa50a04b594e6e9c7c6b6d8713",
+      "R2": "sha256:199146ba1a04ab2b779d7f0d7df316ca892f17d932ac4a14ee13b25bef5b81c8",
+      "R3": "sha256:1f5374eedd97e6e70bb1f7d912ce73ce6d97bd10e2a3efef435b26b9b34529b2",
+      "R4": "sha256:92a3773ae8416d1910f0fef9e9ab2d73909dffe66a2c1b575c8f2519e35c7fe9",
+      "澄清": "sha256:70d226d7c8b7254ec5616b2f0e88488b4022cca7a125e8b79b54e059a24efdff",
+      "澄清-2": "sha256:c26209e66fcb15b5c2218ac4f82590c738e4d7adea13f6aeb98052756639a223",
+      "评审": "sha256:c8678d61b72bf08de3eea5990ece3844d627b34f906e65c47f62bf01d8c8097c",
+      "D1": "sha256:a02fb05c9443f044a18c40cce6ff9c8f339b5189a17f699972e45edfe784f47f",
+      "D2": "sha256:eb9c23fc699c46d994b50c270bc7e4dceb3e4524a3a96d0b796c6e5f1b92ef39",
+      "D3": "sha256:39d10ff9ae60cc0ebdb85a5816507e6e8b37c0bcc84656551ada0599552098ba",
+      "D4": "sha256:93eac22600f546e0d4456032d09e41e81ae8fa129b2c3a020f6692f8d055decd",
+      "D5": "sha256:96a7b3cf3902b53c575fc049003ea82b2233019571784c2c800094527a87a8ab",
+      "D6": "sha256:6c912627989cce6c9be6798392c53f964aaf33507e39c162125eb48412b93a06",
+      "D7": "sha256:8371eb6fbd78ea3f62476d80fc89e2e64a0a369103280985031ce06e5807fad4",
+      "D8": "sha256:a2fcadcfb10f041d01799590169e52731b4b53ad7c6528cc6a7df9663c4d13dc",
+      "D9": "sha256:de2a40cee4ce340f9325387e7eaf603abf3619ad91e92f77cbee241b909a8fb5",
+      "D10": "sha256:a922f3efbb2aaff81d7e57939b810461d3eb547904f8f231b54d04904d4c1c98",
+      "AC-01": "sha256:ded9a21e12dc008be794b96038c31801a90e91cf22979c4a8d7784e778fb888e",
+      "AC-02": "sha256:a36dd2fae98f6e6488bcabe9c0eaf540c467f854ec8cf0cfc279ddc5fd4cac86",
+      "AC-03": "sha256:c452e23f7f754448129ccaf37311e252450e1d7b4a06b411b0934d0b67904b7f",
+      "AC-04": "sha256:e419377a8518189cf6386309bcb757823bb2e42b5cdcc048a46b87f7dcb3eb8f",
+      "AC-05": "sha256:020acd88a653715c3180689c191b54a69f259f5db352131aaf858a1274ae7b14",
+      "AC-06": "sha256:dd7979d3ed7e34029d0dad128526640ef1d046fc4c3a5d32ca33dc4ad2ffc9ea",
+      "AC-07": "sha256:dee9f8b838d28a9fa9d78d33ab3bdef6747ebcacb592f171669aff79f6b646d8",
+      "AC-08": "sha256:a74318f96cb73496ac62426ac0d60b9014a0b3388b37ba4db7a93af4eee039ac",
+      "AC-09": "sha256:92c21f2b6e876d84dadf01de88cfe33e24b474107a76b44abb7b15360ff0216a",
+      "AC-10": "sha256:75067300f637d01ef09d5f9b3f9b215ca819243fce57a557a7ea3234768948b0"
+    },
+    "sourceContentHash": "sha256:a0412a4a194a21a7940cbefdc2f67451ade6c404825d21ec43170bd6760e55eb"
+  }
+}

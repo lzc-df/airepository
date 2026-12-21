@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:0024e1a5d07079effac94e24491ccff304a47c176d99ba57731a9863e2089105",
+  "createdAt": "2026-12-21T10:03:51.060Z",
+  "timing": {
+    "startedAt": "2026-12-21T09:30:20.141Z",
+    "completedAt": "2026-12-21T10:03:51.060Z",
+    "durationMs": 2010919
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000320/delivery-summary.md",
+      "bytes": 2875,
+      "sha256": "sha256:c8bfa3e7c5a515bce3b43660000f94c4082fc596c6348326be8de8b16b1da76b",
+      "title": "图书馆应用 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "app-build:completion",
+      "status": "passed"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=7ACQ8Y/VIG</MasterId>
+  <Id>6=7ACQ8Y/VIG</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdec_worklog</Number>
+      <PkId>6=7C83W+HKT9</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>工作日志单</Name>
+      <Id>6=7ACQ8Y/VIG</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdec_worklog</Number>
+      <PkId>6=7C84+MTHH7</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>工作日志单</Name>
+      <Id>6=7ACQ8Y/VIG</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1797847173845</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>
