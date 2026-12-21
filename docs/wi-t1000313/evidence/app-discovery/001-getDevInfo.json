@@ -1,0 +1,7 @@
+{
+  "command": "getDevInfo",
+  "selector": "",
+  "attempted": false,
+  "ok": false,
+  "error": "AUTH_UNAVAILABLE: <urlopen error [Errno 61] Connection refused>"
+}

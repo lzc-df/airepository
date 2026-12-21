@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:8b3d1b4e328643d20580838c4128c39ea8a731bcd9fceab6d64dda73722b2643",
+  "createdAt": "2026-12-21T02:05:02.388Z",
+  "timing": {
+    "startedAt": "2026-12-21T01:54:36.687Z",
+    "completedAt": "2026-12-21T02:05:02.387Z",
+    "durationMs": 625700
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000313/库存申请单-PRD.md",
+      "bytes": 16820,
+      "sha256": "sha256:1827430dfb3c002f0ba3a180b83264e8d4a4087c9711bb8d62007f033f299198",
+      "title": "库存申请单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:structure-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:artifact-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000313/repos/repo_8fc352649a143d4e/docs/wi-t1000313/库存申请单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:1827430dfb3c002f0ba3a180b83264e8d4a4087c9711bb8d62007f033f299198",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:4fb9abfdc7598370f83cc66289f4387c6f82d1aecb021b62e1045b9aec3c5741",
+        "revision": 1
+      }
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000313",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "库存申请单\n\n开发一个库存申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40251947587993600\",\"issueCode\":\"T1000313\",\"issueTaskId\":\"40251947629936640\",\"roundKey\":\"40251947621548032\",\"issueRevision\":3,\"title\":\"库存申请单\",\"description\":\"开发一个库存申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "request": "库存申请单\n\n开发一个库存申请单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40251947587993600\",\"issueCode\":\"T1000313\",\"issueTaskId\":\"40251947629936640\",\"roundKey\":\"40251947621548032\",\"issueRevision\":3,\"title\":\"库存申请单\",\"description\":\"开发一个库存申请单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "issueId": "40251947587993600",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-21T01:54:36.638Z"
+}

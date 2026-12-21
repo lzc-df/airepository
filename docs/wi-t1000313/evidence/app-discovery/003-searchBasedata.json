@@ -1,0 +1,7 @@
+{
+  "command": "searchBasedata",
+  "selector": "库存",
+  "attempted": false,
+  "ok": false,
+  "error": "AUTH_UNAVAILABLE: <urlopen error [Errno 61] Connection refused>"
+}
