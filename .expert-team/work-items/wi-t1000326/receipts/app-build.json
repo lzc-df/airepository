@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:4a6a3c8033f35a63298686dcc065cf00f805a37af72a262de1103723cb91866d",
+  "createdAt": "2026-12-22T02:36:25.474Z",
+  "timing": {
+    "startedAt": "2026-12-22T01:47:29.204Z",
+    "completedAt": "2026-12-22T02:36:25.474Z",
+    "durationMs": 2936270
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000326/delivery-summary.md",
+      "bytes": 2929,
+      "sha256": "sha256:182d6430533541539ab8ffb0a586d7eabcfa038c7e84c80393878515dd7f6e87",
+      "title": "图书馆应用 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "AC-1",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-2",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-3",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-4",
+      "status": "failed",
+      "note": "负数 -5 保存+提交成功；0 值提交被平台必填控件拦截（0 视同空），平台约束如实记录"
+    },
+    {
+      "checkId": "AC-5",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-6",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-7",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-8",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-9",
+      "status": "not-run",
+      "note": "用户明确指示先不校验分录空行，未实现最少行数校验；平台默认允许空分录提交"
+    },
+    {
+      "checkId": "AC-10",
+      "status": "passed"
+    }
+  ]
+}

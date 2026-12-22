@@ -1,0 +1,212 @@
+{
+  "schemaVersion": "cosmic-test-environment/v1",
+  "baseUrl": "http://127.0.0.1:8881/ierp",
+  "accountId": "1565321489509515264",
+  "source": "app-build verified target",
+  "application": {
+    "appRoot": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000326/repos/repo_8fc352649a143d4e/app/kdec_tsg",
+    "appCode": "kdec_tsg",
+    "appName": "图书馆应用",
+    "appId": "69YYG=S9K5ZB"
+  },
+  "forms": [
+    {
+      "formNumber": "kdec_purinbill",
+      "formName": "内部采购入库单",
+      "previewUrl": "http://127.0.0.1:8881/ierp/?formId=kdec_purinbill&aiv=0cd25289",
+      "listUrl": "http://127.0.0.1:8881/ierp/?formId=bos_list&type=list&billFormId=kdec_purinbill&aiv=a123b669"
+    }
+  ],
+  "summarySha256": "sha256:182d6430533541539ab8ffb0a586d7eabcfa038c7e84c80393878515dd7f6e87",
+  "environmentFile": "app/kdec_tsg/_runtime/test-environment.json",
+  "summary": "在图书馆应用（kdec_tsg）下新建“采购管理”功能分组与内部采购入库单（kdec_purinbill）：单据头含采购组织（组织字段、提交时必填），单据体“物料明细”分录含物料（引用物料基础资料 bd_material）与采购数量（提交时必填）；沿用平台生命周期暂存→提交→审核，单据编号手工录入、提交时必填且唯一；列表提供单据编号搜索、采购组织过滤并可直接打开单据。已在本地环境完成保存、提交、审核、编号唯一性、物料选择、列表查询与打开单据等自测。",
+  "notes": [
+    "AC-9（空分录提交拦截）：用户明确指示“先不用校验分录行的空行”，未实现分录最少行数校验；平台默认允许 0 行分录提交（实测提交成功）。",
+    "AC-4 采购数量 0 值：平台必填数量控件将 0 视同空值，保存成功但提交被必填校验拦截；负数（-5）保存与提交均成功、无范围校验。0 值行为属平台约束，与口径 D3 字面（0 可提交）存在差异，已如实记录为自测未通过项。",
+    "R1（提交时采购组织为空的提交级拦截）：以 mustInput 元数据、字段级“值不能为空”运行时提示及与 R2/R3 相同的平台必填机制佐证；自动化无法清空组织控件做提交级实测，QA 如需可补充人工复核。",
+    "D5/D6/D7 为需求阶段专家建议口径：已按平台标准实现并经运行时自测（提交时必填时点、暂存→提交→审核生命周期与手工编号唯一、列表默认列与创建时间降序排序）；其中 D7 关联的两项列表条目按冻结需求记录为待用户确认的决策项。"
+  ],
+  "deliveryScope": {
+    "completed": [
+      {
+        "itemId": "F-5c2977ae0577"
+      },
+      {
+        "itemId": "F-16f817bde504"
+      },
+      {
+        "itemId": "F-1496b896b99c"
+      },
+      {
+        "itemId": "F-c4db9582aff0"
+      },
+      {
+        "itemId": "F-5c2977ae05775fd5b8"
+      },
+      {
+        "itemId": "R1"
+      },
+      {
+        "itemId": "R2"
+      },
+      {
+        "itemId": "R3"
+      },
+      {
+        "itemId": "R4"
+      },
+      {
+        "itemId": "D1"
+      },
+      {
+        "itemId": "D2"
+      },
+      {
+        "itemId": "D3"
+      },
+      {
+        "itemId": "D4"
+      }
+    ],
+    "remaining": [
+      {
+        "itemId": "F-c19cf5abe302",
+        "reason": "D7 列表显示列口径为需求阶段专家建议（平台默认实现），已按平台默认列（单据编号/采购组织/单据状态/创建人/创建时间）实现并实测，口径正式确认待用户决定",
+        "category": "decision"
+      },
+      {
+        "itemId": "F-82c0fb3b7003",
+        "reason": "D7 默认排序口径为需求阶段专家建议（平台默认实现），已按创建时间降序实现并实测，口径正式确认待用户决定",
+        "category": "decision"
+      }
+    ],
+    "selfTest": [
+      {
+        "acceptanceId": "AC-1",
+        "status": "passed",
+        "expected": "单据创建页查看单据结构：单据头含采购组织组织字段，单据体物料明细分录含物料、采购数量两列",
+        "actual": "建模 readback 与浏览器检查一致：采购组织 OrgField（关联 bos_org，必填）、物料 BasedataField（引用 bd_material，必填）、采购数量 DecimalField（必填）；PC 卡片布局与列表配置 verified（21 项 verifiedTargets 全部通过）",
+        "evidence": [
+          "app/kdec_tsg/_runtime/output/cosmic-build/d8cd8486ced0d50c6a3bfe809dc4b49207e2ccdf3ea500bfc2c23522c2302ec0/run-result.json"
+        ]
+      },
+      {
+        "acceptanceId": "AC-2",
+        "status": "passed",
+        "expected": "新建单据不录任何业务字段（含单据编号）点击保存：保存成功，单据为暂存状态，编号允许为空",
+        "actual": "空表单点击保存提示“保存成功。”，列表出现空编号暂存单，未录任何业务字段",
+        "evidence": [
+          "浏览器实测（账号 19878646377，保存成功通知与列表观察）"
+        ]
+      },
+      {
+        "acceptanceId": "AC-3",
+        "status": "passed",
+        "expected": "暂存单采购组织、某行物料或采购数量为空时点击提交：提交被拦截并提示必填（R1–R3）",
+        "actual": "物料为空提交被拦并提示“请按要求填写”物料“。”；采购数量为空提交被拦并提示“请按要求填写”采购数量“。”；采购组织为空以字段级“值不能为空”提示与 mustInput 元数据及同一平台必填机制佐证（自动化无法清空组织控件做提交级实测）",
+        "evidence": [
+          "浏览器实测提交拦截提示"
+        ]
+      },
+      {
+        "acceptanceId": "AC-4",
+        "status": "failed",
+        "expected": "录入采购数量为 0 或负数：保存并提交均成功，不被数量范围拦截（R4、D3）",
+        "actual": "负数 -5 保存与提交均成功（PURIN-T03 已提交，无范围拦截）；0 值保存成功但提交被“请按要求填写”采购数量“。”拦截——平台必填数量控件将 0 视同空值，属平台约束而非数量范围校验",
+        "reason": "0 值提交被平台必填校验拦截，与口径 D3 字面预期（0 可保存并提交）存在平台约束差异"
+      },
+      {
+        "acceptanceId": "AC-5",
+        "status": "passed",
+        "expected": "已提交单据点击审核：审核成功，单据状态变为已审核",
+        "actual": "PURIN-T01 提交后点击审核提示“审核成功。”，单据状态变为已审核，审核人陈来珍",
+        "evidence": [
+          "浏览器实测（审核成功通知与卡片状态）"
+        ]
+      },
+      {
+        "acceptanceId": "AC-6",
+        "status": "passed",
+        "expected": "手工录入单据编号提交成功后，另一单据录入相同编号提交：第二次提交被编号唯一性校验拦截（D6）",
+        "actual": "另一单重复录入 PURIN-T01 提交被拦截，提示““单据编号” 值 “PURIN-T01” 已存在，请输入其他值。”",
+        "evidence": [
+          "浏览器实测提交拦截提示"
+        ]
+      },
+      {
+        "acceptanceId": "AC-7",
+        "status": "passed",
+        "expected": "分录物料字段打开选择界面：列出物料基础资料（bd_material）已有记录并可选择",
+        "actual": "物料 F7 弹窗列出 bd_material 记录（笔记本 Item-00000001、饮水机 Item-00000002）并成功选择到分录行",
+        "evidence": [
+          "浏览器实测 F7 弹窗候选与选择"
+        ]
+      },
+      {
+        "acceptanceId": "AC-8",
+        "status": "passed",
+        "expected": "图书馆应用→采购管理菜单打开内部采购入库单列表：可按单据编号、采购组织查询并打开单据",
+        "actual": "列表搜索“PURIN-T03”仅返回 1 条；采购组织过滤字段存在且生效（过滤条件“采购组织：ierp”与“单据编号 PURIN-T03”同时应用）；点击行打开卡片显示 PURIN-T03 已提交、分录 笔记本 -5.00；列表默认按创建时间降序",
+        "evidence": [
+          "浏览器实测（列表快照与卡片打开）"
+        ]
+      },
+      {
+        "acceptanceId": "AC-9",
+        "status": "not-run",
+        "reason": "用户明确指示“先不用校验分录行的空行”，本阶段不实现分录最少行数校验；平台默认允许空分录提交（实测 0 行分录提交成功）"
+      },
+      {
+        "acceptanceId": "AC-10",
+        "status": "passed",
+        "expected": "暂存（未提交）单据点击审核：审核被拦截，提示单据非已提交状态",
+        "actual": "暂存单点击审核被拦截，提示“单据状态必须为已提交才能审核。”，单据状态保持暂存不变",
+        "evidence": [
+          "浏览器实测审核拦截提示"
+        ]
+      }
+    ],
+    "evidence": [
+      "app/kdec_tsg/_runtime/output/cosmic-build/d8cd8486ced0d50c6a3bfe809dc4b49207e2ccdf3ea500bfc2c23522c2302ec0/run-result.json — model.create verified readback：kdec_purinbill 单据头/物料明细分录、采购组织/物料/采购数量字段、PC 布局与列表配置共 21 项 verifiedTargets 全部通过",
+      "app/kdec_tsg/_runtime/purinbill-delivery.json — finalizer 交付回执（卡片、TEST_ENVIRONMENT_HANDOFF、previewEvidence fresh）",
+      "app/kdec_tsg/_runtime/dym-sync/175e66612c8f4698a329719592e77e84.json — DYM 源同步 succeeded（kdec_purinbill.dym 与 kdec_purinbill.zh_CN.dymx 及 sha256）"
+    ]
+  },
+  "requirementsBaseline": {
+    "path": "内部采购入库单-PRD.md",
+    "sha256": "sha256:266db2cef23b984090a03b05818503a1b9cc08189b06c2bdd323a0695e55f2cc",
+    "revision": 1,
+    "semanticHash": "sha256:7c802ba7913a0050da9dcfa01fcbff70a156772ce4b970003b38c3c5c70f68cc",
+    "itemHashes": {
+      "F-5c2977ae0577": "sha256:12ea2506792d72beac5d694541f18bf80d56d9ddf986ea96b2dec471e1000f19",
+      "F-16f817bde504": "sha256:fdc281807a0edc4a370ddcad4170cf6e1228a7b9bf9b0675dd5a8d0acfae5c86",
+      "F-1496b896b99c": "sha256:342f336111e06b18b383efc6bb79cb70cee90541366b63950081ca084f4d3f38",
+      "F-c4db9582aff0": "sha256:9c92536b7791d2832e6e9aa9b64b875fa6e89061f200987a00676df749072675",
+      "F-5c2977ae05775fd5b8": "sha256:01e0d78fada887c2217e4cef0b1cca223e23de65a611f1d750a7027bfdefb47e",
+      "F-c19cf5abe302": "sha256:cb7ebc8d1e8e057119324e28530c5a028ff1d74a10ec6d0a59c3a1518b0fda4f",
+      "F-82c0fb3b7003": "sha256:acc296bd6f264843bcdf913bc8d345137e760fe195f7996a123c93103201b873",
+      "R1": "sha256:a8796ae15dc223d6483e28f9809fc8c650f90150b2bb84c2b95dee765bc8268f",
+      "R2": "sha256:c27115b1fd36beccbdd14a991302b869d0314b9877b476b9f95a426159648ca7",
+      "R3": "sha256:d56210090529f1c4d1ba3b52bdf50c54df7907c987039c6562cfea3c967db6c8",
+      "R4": "sha256:04d94b015ac99eeeb804b7b36d8265b18e69654f6765c6e5523cfee1babbb7c1",
+      "D1": "sha256:c79fbb8419779f14436f8c91616ad5d23fe0d5efb901a701decf843baaf3d2ea",
+      "D2": "sha256:39bbc8896f6e366a69b687e5d6f3f2d77d02f7196069de7ae9faa084f9d945a8",
+      "D3": "sha256:bb7443339f569ad4ee6efb749d552f51698a0d9987d25ad02f757358143c5273",
+      "D4": "sha256:1ca457b1611fcf1958b8ff05fea6ba5496e87d3c0481f078527820c701b8cc49",
+      "D5": "sha256:6c0a82d7c2dd1ce1430c0590ff5e3a99904c87193bc030eb076a5aa49fd6bac5",
+      "D6": "sha256:e8209eb404ff5967bcef6a9916516d45fba07cf2f6c5f16d58f31866d86b02f3",
+      "D7": "sha256:14c0a7cb6753bd334b2819f241d53ace1080e0ebf9c5de3e2db061e6e4d7c516",
+      "AC-1": "sha256:2e9f6843359eac10719badb2a0b230455f0cedd29850e964c7d344c8b870a101",
+      "AC-2": "sha256:e8054162f1bf6fa897a03a8ea9d175824d5fbbfadf88963430d85a725f8bbcf5",
+      "AC-3": "sha256:127c8051ef783b151c99bad617f4c4cc5b34362f917a5ab939e5f1b4b2d08b6f",
+      "AC-4": "sha256:0789a5c5e5a6ba34af0d8374bf3f114b57aeb3354b25e03e6374cb3217c38a62",
+      "AC-5": "sha256:d91100d8094240b334faf31bb9bc553a300f786bdc78ce5b804848ca1ff1ef92",
+      "AC-6": "sha256:75f8fc39a65cffccff9466dcb5b01e36620acdcb20ff7082cd4ab6020160a6e8",
+      "AC-7": "sha256:6847feb65b2b8c02b7d4d6e0104b4ce4a1e49431481833a80cd0443298124176",
+      "AC-8": "sha256:26964822207d1dba245607add594745c13e7068c3eca58aea29f09248afc4008",
+      "AC-9": "sha256:f9fd4993bdd7c5187e2e49f9f43bf21e2ddf3ee77d8a1de4585571e0051f8fde",
+      "AC-10": "sha256:229b6a2b0e153d7ccf4148ece3198c270daffdd657272ab38929cabc8e3c17dd"
+    },
+    "sourceContentHash": "sha256:266db2cef23b984090a03b05818503a1b9cc08189b06c2bdd323a0695e55f2cc"
+  }
+}

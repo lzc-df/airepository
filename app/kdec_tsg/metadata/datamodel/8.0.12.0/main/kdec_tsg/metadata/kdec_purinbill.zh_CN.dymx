@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=9O0I93L3H4</MasterId>
+  <Id>6=9O0I93L3H4</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdec_purinbill</Number>
+      <PkId>6=9O0VNU4BH7</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>内部采购入库单</Name>
+      <Id>6=9O0I93L3H4</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdec_purinbill</Number>
+      <PkId>6=9O0VQWT6XF</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>内部采购入库单</Name>
+      <Id>6=9O0I93L3H4</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1797904475862</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>
