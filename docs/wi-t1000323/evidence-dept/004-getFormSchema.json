@@ -1,0 +1,1863 @@
+{
+  "command": "getFormSchema",
+  "selector": "kdec_kcsqd",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "formId": "6=6VA7IDVB18",
+      "formName": "库存申请单",
+      "schemaText": "## 当前模型结构\n\n### 实体: kdec_kcsqd（库存申请单） [BillEntity] 表: tk_kdec_kcsqd\n\n字段: billno（单据编号） 类型=BillNoField [必填]\n字段: billstatus（单据状态） 类型=BillStatusField [必填]\n字段: creator（创建人） 类型=CreaterField [引用=bos_user]\n字段: modifier（修改人） 类型=ModifierField [引用=bos_user]\n字段: auditor（审核人） 类型=UserField [引用=bos_user]\n字段: auditdate（审核日期） 类型=DateTimeField\n字段: modifytime（修改时间） 类型=ModifyDateField\n字段: createtime（创建时间） 类型=CreateDateField\n字段: kdec_sqr（申请人） 类型=UserField [引用=bos_user] [必填]\n字段: kdec_sqbm（申请部门） 类型=OrgField [引用=bos_org] [必填]\n字段: kdec_sqrq（申请日期） 类型=DateField [必填]\n字段: kdec_sqyt（申请用途） 类型=TextField\n字段: kdec_bz（备注） 类型=TextAreaField\n### 实体: kdec_kcsqd_wlmx（物料明细） [EntryEntity] 表: tk_kdec_kcsqd_wlmx\n  字段: modifierfield（修改人） 类型=ModifierField [引用=bos_user]\n  字段: modifydatefield（修改时间） 类型=ModifyDateField\n  字段: kdec_wl（物料） 类型=MaterielField [引用=bd_material] [必填]\n  字段: kdec_ggxh（规格型号） 类型=TextField\n  字段: kdec_jldw（计量单位） 类型=UnitField [引用=bd_measureunits]\n  字段: kdec_sqsl（申请数量） 类型=QtyField [必填]\n  字段: kdec_xqrq（需求日期） 类型=DateField\n  字段: kdec_mxbz（明细备注） 类型=TextAreaField\n\n",
+      "formNumber": "kdec_kcsqd",
+      "formLayout": {
+        "key": "kdec_kcsqd",
+        "name": "库存申请单",
+        "type": "BillFormAp",
+        "id": "6=6VA7IDVB18",
+        "parentId": "",
+        "index": -1,
+        "visible": "init,new,edit,view,submit,audit",
+        "lock": null,
+        "invisible": false,
+        "hidden": false,
+        "children": [
+          {
+            "key": "titlepanelflex",
+            "name": "Flex面板",
+            "type": "FlexPanelAp",
+            "id": "EAcA9tD56p",
+            "parentId": "6=6VA7IDVB18",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "titlepanel",
+                "name": "标题区",
+                "type": "FlexPanelAp",
+                "id": "IqwYozqfCk",
+                "parentId": "EAcA9tD56p",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "tbmain",
+                    "name": "工具栏",
+                    "type": "ToolbarAp",
+                    "id": "KEFmJcZ1zW",
+                    "parentId": "IqwYozqfCk",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "bar_new",
+                        "name": "新增",
+                        "type": "BarItemAp",
+                        "id": "kIVBPRmNap",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 0,
+                        "visible": "init,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "new"
+                      },
+                      {
+                        "key": "bar_del",
+                        "name": "删除",
+                        "type": "BarItemAp",
+                        "id": "KTGVz6Bi1k",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 1,
+                        "visible": "init,edit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "delete"
+                      },
+                      {
+                        "key": "bar_save",
+                        "name": "保存",
+                        "type": "BarItemAp",
+                        "id": "LTouS4Ri1Q",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 2,
+                        "visible": "init,new,edit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "save"
+                      },
+                      {
+                        "key": "bar_modify",
+                        "name": "修改",
+                        "type": "BarItemAp",
+                        "id": "52qm5tM3D3",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 3,
+                        "visible": "view,init",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "modify"
+                      },
+                      {
+                        "key": "bar_submit",
+                        "name": "提交",
+                        "type": "BarItemAp",
+                        "id": "lgThqDlzuX",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 4,
+                        "visible": "init,new,edit,submit",
+                        "lock": "submit",
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "submit"
+                      },
+                      {
+                        "key": "bar_audit",
+                        "name": "审核",
+                        "type": "BarItemAp",
+                        "id": "rll2vYoF7P",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 5,
+                        "visible": "init,submit,audit",
+                        "lock": "audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "audit"
+                      },
+                      {
+                        "key": "bar_submitandnew",
+                        "name": "提交并新增",
+                        "type": "BarItemAp",
+                        "id": "EhYF8uWHHu",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 6,
+                        "visible": "init,new,edit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "submitandnew"
+                      },
+                      {
+                        "key": "bar_print",
+                        "name": "打印",
+                        "type": "BarItemAp",
+                        "id": "6=6VA7MDS5O0",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 7,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "printpreview"
+                      },
+                      {
+                        "key": "bar_more",
+                        "name": "更多",
+                        "type": "BarItemAp",
+                        "id": "h3UcTwsBYy",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 8,
+                        "visible": "",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": null
+                      },
+                      {
+                        "key": "bar_close",
+                        "name": "退出",
+                        "type": "BarItemAp",
+                        "id": "D82caHpEvG",
+                        "parentId": "KEFmJcZ1zW",
+                        "index": 9,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "operationKey": "close"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "pagepanel",
+                    "name": "翻页面板",
+                    "type": "FlexPanelAp",
+                    "id": "3Q0UfFspUF",
+                    "parentId": "IqwYozqfCk",
+                    "index": 1,
+                    "visible": "init,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "imageap",
+                        "name": "矢量图标",
+                        "type": "VectorAp",
+                        "id": "qi9HRKzHFp",
+                        "parentId": "3Q0UfFspUF",
+                        "index": 0,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false
+                      },
+                      {
+                        "key": "imageap1",
+                        "name": "矢量图标",
+                        "type": "VectorAp",
+                        "id": "w6sSSb8d9t",
+                        "parentId": "3Q0UfFspUF",
+                        "index": 1,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false
+                      },
+                      {
+                        "key": "imageap2",
+                        "name": "矢量图标",
+                        "type": "VectorAp",
+                        "id": "2oT9R6aw4B",
+                        "parentId": "3Q0UfFspUF",
+                        "index": 2,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false
+                      },
+                      {
+                        "key": "imageap3",
+                        "name": "矢量图标",
+                        "type": "VectorAp",
+                        "id": "cSyZkwaoF1",
+                        "parentId": "3Q0UfFspUF",
+                        "index": 3,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "contentpanelflex",
+            "name": "Flex面板",
+            "type": "FlexPanelAp",
+            "id": "UFv60F0FiX",
+            "parentId": "6=6VA7IDVB18",
+            "index": 2,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "contentpanel",
+                "name": "内容区",
+                "type": "FlexPanelAp",
+                "id": "sb5ReliwR1",
+                "parentId": "UFv60F0FiX",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "fs_baseinfo",
+                    "name": "基本信息",
+                    "type": "FieldsetPanelAp",
+                    "id": "mqK0FWAH2I",
+                    "parentId": "sb5ReliwR1",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "billno",
+                        "name": "单据编号",
+                        "type": "FieldAp",
+                        "id": "bdJvQ9RWla",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 0,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "bdJvQ9RWla"
+                      },
+                      {
+                        "key": "billstatus",
+                        "name": "单据状态",
+                        "type": "FieldAp",
+                        "id": "6q69iznvHX",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 1,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "6q69iznvHX"
+                      },
+                      {
+                        "key": "kdec_sqr",
+                        "name": "申请人",
+                        "type": "FieldAp",
+                        "id": "LpxE3pwQ",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 2,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "LpxE3pwQ"
+                      },
+                      {
+                        "key": "kdec_sqbm",
+                        "name": "申请部门",
+                        "type": "FieldAp",
+                        "id": "6re4r254",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 3,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "6re4r254"
+                      },
+                      {
+                        "key": "kdec_sqrq",
+                        "name": "申请日期",
+                        "type": "FieldAp",
+                        "id": "PTAgJB5R",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 4,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "PTAgJB5R"
+                      },
+                      {
+                        "key": "kdec_sqyt",
+                        "name": "申请用途",
+                        "type": "FieldAp",
+                        "id": "flipa4cK",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 5,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "flipa4cK"
+                      },
+                      {
+                        "key": "kdec_bz",
+                        "name": "备注",
+                        "type": "FieldAp",
+                        "id": "JqX0dC8Y",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 6,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "JqX0dC8Y"
+                      },
+                      {
+                        "key": "creator",
+                        "name": "创建人",
+                        "type": "FieldAp",
+                        "id": "mGJPp5Qux7",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 7,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "mGJPp5Qux7"
+                      },
+                      {
+                        "key": "auditor",
+                        "name": "审核人",
+                        "type": "FieldAp",
+                        "id": "GnxpBjqGJ5",
+                        "parentId": "mqK0FWAH2I",
+                        "index": 8,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "new,edit,submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "GnxpBjqGJ5"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "fs_hideninfo",
+                    "name": "系统隐藏字段",
+                    "type": "FieldsetPanelAp",
+                    "id": "xTQZ9d8tHa",
+                    "parentId": "sb5ReliwR1",
+                    "index": 2,
+                    "visible": "",
+                    "lock": null,
+                    "invisible": true,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "modifier",
+                        "name": "修改人",
+                        "type": "FieldAp",
+                        "id": "z7HtZmkVaA",
+                        "parentId": "xTQZ9d8tHa",
+                        "index": 0,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "z7HtZmkVaA"
+                      },
+                      {
+                        "key": "auditdate",
+                        "name": "审核日期",
+                        "type": "FieldAp",
+                        "id": "AcFosbN4Er",
+                        "parentId": "xTQZ9d8tHa",
+                        "index": 1,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "AcFosbN4Er"
+                      },
+                      {
+                        "key": "createtime",
+                        "name": "创建时间",
+                        "type": "FieldAp",
+                        "id": "UoRNfdrXDX",
+                        "parentId": "xTQZ9d8tHa",
+                        "index": 2,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "UoRNfdrXDX"
+                      },
+                      {
+                        "key": "modifytime",
+                        "name": "修改时间",
+                        "type": "FieldAp",
+                        "id": "ZmbqWNZPUl",
+                        "parentId": "xTQZ9d8tHa",
+                        "index": 3,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": "submit,audit",
+                        "invisible": false,
+                        "hidden": false,
+                        "fieldId": "ZmbqWNZPUl"
+                      }
+                    ]
+                  },
+                  {
+                    "key": "advconap",
+                    "name": "物料明细",
+                    "type": "AdvConAp",
+                    "id": "6=6VA7MHDKVN",
+                    "parentId": "sb5ReliwR1",
+                    "index": 2,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "advconsummarypanelap",
+                        "name": "高级面板摘要容器",
+                        "type": "AdvConSummaryPanelAp",
+                        "id": "6=6VA7MONEXU",
+                        "parentId": "6=6VA7MHDKVN",
+                        "index": 0,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false
+                      },
+                      {
+                        "key": "advcontoolbarap",
+                        "name": "高级面板工具栏",
+                        "type": "AdvConToolbarAp",
+                        "id": "6=6VA7MS9UF2",
+                        "parentId": "6=6VA7MHDKVN",
+                        "index": 1,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "children": [
+                          {
+                            "key": "tb_new",
+                            "name": "增行",
+                            "type": "AdvConBarItemAp",
+                            "id": "6=6VA7MS9UF3",
+                            "parentId": "6=6VA7MS9UF2",
+                            "index": 0,
+                            "visible": "init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false,
+                            "operationKey": "newentry"
+                          },
+                          {
+                            "key": "tb_del",
+                            "name": "删行",
+                            "type": "AdvConBarItemAp",
+                            "id": "6=6VA7MS9V3C",
+                            "parentId": "6=6VA7MS9UF2",
+                            "index": 0,
+                            "visible": "init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false,
+                            "operationKey": "deleteentry"
+                          }
+                        ]
+                      },
+                      {
+                        "key": "advconchildcanelap",
+                        "name": "高级面板子容器",
+                        "type": "AdvConChildPanelAp",
+                        "id": "6=6VA7MS9V3B",
+                        "parentId": "6=6VA7MHDKVN",
+                        "index": 2,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "children": [
+                          {
+                            "key": "kdec_kcsqd_wlmx",
+                            "name": "物料明细",
+                            "type": "EntryAp",
+                            "id": "6=6VA7MS9UF4",
+                            "parentId": "6=6VA7MS9V3B",
+                            "index": 0,
+                            "visible": "init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false,
+                            "children": [
+                              {
+                                "key": "modifierfield",
+                                "name": "修改人",
+                                "type": "EntryFieldAp",
+                                "id": "6=6VA7MS9V3D",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": true,
+                                "hidden": false,
+                                "fieldId": "6=6VA7MS9V3D"
+                              },
+                              {
+                                "key": "kdec_wl",
+                                "name": "物料",
+                                "type": "EntryFieldAp",
+                                "id": "BMkXABZE",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "BMkXABZE"
+                              },
+                              {
+                                "key": "kdec_ggxh",
+                                "name": "规格型号",
+                                "type": "EntryFieldAp",
+                                "id": "4xcOhNRK",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "new,edit,submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "4xcOhNRK"
+                              },
+                              {
+                                "key": "kdec_jldw",
+                                "name": "计量单位",
+                                "type": "EntryFieldAp",
+                                "id": "kRKsG6fP",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "new,edit,submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "kRKsG6fP"
+                              },
+                              {
+                                "key": "kdec_sqsl",
+                                "name": "申请数量",
+                                "type": "EntryFieldAp",
+                                "id": "M4rkJ4P7",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "M4rkJ4P7"
+                              },
+                              {
+                                "key": "kdec_xqrq",
+                                "name": "需求日期",
+                                "type": "EntryFieldAp",
+                                "id": "4OCSAZeo",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "4OCSAZeo"
+                              },
+                              {
+                                "key": "kdec_mxbz",
+                                "name": "明细备注",
+                                "type": "EntryFieldAp",
+                                "id": "AHiblY1r",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 0,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": false,
+                                "hidden": false,
+                                "fieldId": "AHiblY1r"
+                              },
+                              {
+                                "key": "modifydatefield",
+                                "name": "修改时间",
+                                "type": "EntryFieldAp",
+                                "id": "6=6VA7MS9UF5",
+                                "parentId": "6=6VA7MS9UF4",
+                                "index": 1,
+                                "visible": "init,new,edit,view,submit,audit",
+                                "lock": "submit,audit",
+                                "invisible": true,
+                                "hidden": false,
+                                "fieldId": "6=6VA7MS9UF5"
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "key": "attachmentpanel",
+                    "name": "附件",
+                    "type": "AttachmentPanelAp",
+                    "id": "rrz4n5821A",
+                    "parentId": "sb5ReliwR1",
+                    "index": 3,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": "view,submit,audit",
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "listLayout": {
+        "key": "cardviewdesigner",
+        "name": "库存申请单列表",
+        "type": "FormAp",
+        "id": "b599405400000aac",
+        "parentId": "",
+        "index": -1,
+        "visible": "init,new,edit,view,submit,audit",
+        "lock": null,
+        "invisible": false,
+        "hidden": false,
+        "children": [
+          {
+            "key": "_filtercontainer_",
+            "name": "过滤控件",
+            "type": "FilterContainerAp",
+            "id": "_FilterContainer_",
+            "parentId": "b599405400000aac",
+            "index": 0,
+            "visible": "default,lookup,init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "fastsearchgridview",
+                "name": "快捷搜索视图",
+                "type": "FastSearchGridViewAp",
+                "id": "fastsearchgridview",
+                "parentId": "_FilterContainer_",
+                "index": 0,
+                "visible": "default,lookup,init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "filtercolumnap",
+                    "name": "单据编号",
+                    "type": "FilterColumnAp",
+                    "id": "3bdba44700012cac",
+                    "parentId": "fastsearchgridview",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "key": "filtergridview",
+                "name": "常用过滤视图",
+                "type": "FilterGridViewAp",
+                "id": "filtergridview",
+                "parentId": "_FilterContainer_",
+                "index": 0,
+                "visible": "default,lookup,init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "commondatefiltercolumnap",
+                    "name": "创建时间",
+                    "type": "CommonDateFilterColumnAp",
+                    "id": "3c48f498000000ac",
+                    "parentId": "filtergridview",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listfilter_c32bb924a490d100",
+                    "name": "单据状态",
+                    "type": "CommonFilterColumnAp",
+                    "id": "6=6VAT=0K754",
+                    "parentId": "filtergridview",
+                    "index": 1,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listfilter_c251f1770f2aec0f",
+                    "name": "申请人",
+                    "type": "CommonBaseDataFilterColumnAp",
+                    "id": "6=6VATDZR6P1",
+                    "parentId": "filtergridview",
+                    "index": 2,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listfilter_85459b693962a746",
+                    "name": "申请部门",
+                    "type": "CommonBaseDataFilterColumnAp",
+                    "id": "6=6VATI4XX0D",
+                    "parentId": "filtergridview",
+                    "index": 3,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listfilter_a2b2f7d1015bb623",
+                    "name": "申请日期",
+                    "type": "CommonDateFilterColumnAp",
+                    "id": "6=6VATI4XWC4",
+                    "parentId": "filtergridview",
+                    "index": 4,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "key": "schemefilterview",
+                "name": "方案过滤视图",
+                "type": "SchemeFilterViewAp",
+                "id": "schemefilterview",
+                "parentId": "_FilterContainer_",
+                "index": 0,
+                "visible": "default,lookup,init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "schemefiltercolumnap",
+                    "name": "单据编号",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000001ac",
+                    "parentId": "schemefilterview",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap1",
+                    "name": "单据状态",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000002ac",
+                    "parentId": "schemefilterview",
+                    "index": 1,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap2",
+                    "name": "创建人.编码",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "0c354733000029ac",
+                    "parentId": "schemefilterview",
+                    "index": 2,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap3",
+                    "name": "创建人.姓名",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000004ac",
+                    "parentId": "schemefilterview",
+                    "index": 3,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap4",
+                    "name": "创建时间",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000005ac",
+                    "parentId": "schemefilterview",
+                    "index": 4,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap5",
+                    "name": "修改人.编码",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "0c35473300002aac",
+                    "parentId": "schemefilterview",
+                    "index": 5,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap6",
+                    "name": "修改人.姓名",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000007ac",
+                    "parentId": "schemefilterview",
+                    "index": 6,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap7",
+                    "name": "修改时间",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "3c48f498000008ac",
+                    "parentId": "schemefilterview",
+                    "index": 7,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap8",
+                    "name": "审核人.编码",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "0c354733000089ac",
+                    "parentId": "schemefilterview",
+                    "index": 8,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap9",
+                    "name": "审核人.姓名",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "0c35473300008aac",
+                    "parentId": "schemefilterview",
+                    "index": 9,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "schemefiltercolumnap10",
+                    "name": "审核日期",
+                    "type": "SchemeFilterColumnAp",
+                    "id": "0c35473300008bac",
+                    "parentId": "schemefilterview",
+                    "index": 10,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "key": "_toolbar_",
+            "name": "列表工具栏",
+            "type": "ToolbarAp",
+            "id": "_toolbar_",
+            "parentId": "b599405400000aac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "tblnew",
+                "name": "新增",
+                "type": "BarItemAp",
+                "id": "Zo8wOnyDY9",
+                "parentId": "_toolbar_",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "new"
+              },
+              {
+                "key": "tbldel",
+                "name": "删除",
+                "type": "BarItemAp",
+                "id": "OvgxI5gWL2",
+                "parentId": "_toolbar_",
+                "index": 1,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "delete"
+              },
+              {
+                "key": "tblsubmit",
+                "name": "提交",
+                "type": "BarItemAp",
+                "id": "B1FhKuPfdO",
+                "parentId": "_toolbar_",
+                "index": 2,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "submit"
+              },
+              {
+                "key": "tblcheck",
+                "name": "审核",
+                "type": "BarItemAp",
+                "id": "Kjzu8gL1hf",
+                "parentId": "_toolbar_",
+                "index": 3,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "audit"
+              },
+              {
+                "key": "tblprint",
+                "name": "打印",
+                "type": "BarItemAp",
+                "id": "6=6VA7MHDLIU",
+                "parentId": "_toolbar_",
+                "index": 4,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "printpreview"
+              },
+              {
+                "key": "baritemap",
+                "name": "更多",
+                "type": "BarItemAp",
+                "id": "zjVqWIBz78",
+                "parentId": "_toolbar_",
+                "index": 5,
+                "visible": "default",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": null
+              },
+              {
+                "key": "tblrefresh",
+                "name": "刷新",
+                "type": "BarItemAp",
+                "id": "A1rAK3E1tN",
+                "parentId": "_toolbar_",
+                "index": 6,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "refresh"
+              },
+              {
+                "key": "tblclose",
+                "name": "退出",
+                "type": "BarItemAp",
+                "id": "L5KjoFATBJ",
+                "parentId": "_toolbar_",
+                "index": 7,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "operationKey": "close"
+              }
+            ]
+          },
+          {
+            "key": "_billlist_",
+            "name": "单据模板列表",
+            "type": "BillListAp",
+            "id": "_BillList_",
+            "parentId": "b599405400000aac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "gridview",
+                "name": "表格视图",
+                "type": "ListGridViewAp",
+                "id": "gridview",
+                "parentId": "_BillList_",
+                "index": 0,
+                "visible": "default,lookup,init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "seq",
+                    "name": "序号",
+                    "type": "ListColumnAp",
+                    "id": "50572faa000000ac",
+                    "parentId": "gridview",
+                    "index": 0,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "colbillno",
+                    "name": "单据编号",
+                    "type": "ListColumnAp",
+                    "id": "b5994054000011ac",
+                    "parentId": "gridview",
+                    "index": 1,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "combolistcolumnap",
+                    "name": "单据状态",
+                    "type": "ComboListColumnAp",
+                    "id": "f87b7292000031ac",
+                    "parentId": "gridview",
+                    "index": 2,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_kdec_sqr",
+                    "name": "申请人",
+                    "type": "ListColumnAp",
+                    "id": "DqlDGii5",
+                    "parentId": "gridview",
+                    "index": 3,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_kdec_sqbm",
+                    "name": "申请部门",
+                    "type": "ListColumnAp",
+                    "id": "uQOY5jJw",
+                    "parentId": "gridview",
+                    "index": 4,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_kdec_sqrq",
+                    "name": "申请日期",
+                    "type": "DateListColumnAp",
+                    "id": "drd35cPr",
+                    "parentId": "gridview",
+                    "index": 5,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_kdec_sqyt",
+                    "name": "申请用途",
+                    "type": "ListColumnAp",
+                    "id": "QtYMfxpI",
+                    "parentId": "gridview",
+                    "index": 6,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_kdec_bz",
+                    "name": "备注",
+                    "type": "ListColumnAp",
+                    "id": "73TV6V8C",
+                    "parentId": "gridview",
+                    "index": 7,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  },
+                  {
+                    "key": "listcol_createtime",
+                    "name": "创建时间",
+                    "type": "DateListColumnAp",
+                    "id": "6=6VKFYG07OY",
+                    "parentId": "gridview",
+                    "index": 8,
+                    "visible": "default,lookup,init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "key": "cardview",
+                "name": "卡片视图",
+                "type": "ListCardViewAp",
+                "id": "cardview",
+                "parentId": "_BillList_",
+                "index": 0,
+                "visible": "default",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "cardviewrow",
+                    "name": "卡片视图行",
+                    "type": "CardRowPanelAp",
+                    "id": "b599405400000bac",
+                    "parentId": "cardview",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false
+                  }
+                ]
+              },
+              {
+                "key": "qingview",
+                "name": "轻分析视图",
+                "type": "QingViewAp",
+                "id": "qingview",
+                "parentId": "_BillList_",
+                "index": 0,
+                "visible": "default",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              }
+            ]
+          }
+        ]
+      },
+      "mobFormLayout": {
+        "key": "bos_billtpl_mob",
+        "name": "",
+        "type": "MobileBillFormAp",
+        "id": "00305e8b000006ac",
+        "parentId": "",
+        "index": -1,
+        "visible": "init,new,edit,view,submit,audit",
+        "lock": null,
+        "invisible": false,
+        "hidden": false,
+        "children": [
+          {
+            "key": "layoutflexap",
+            "name": "字段布局容器",
+            "type": "LayoutFlexAp",
+            "id": "6=6VA7N8DY1X",
+            "parentId": "00305e8b000006ac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "billno",
+                "name": "单据编号",
+                "type": "FieldAp",
+                "id": "l0yky0Xm63",
+                "parentId": "6=6VA7N8DY1X",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": "submit,audit",
+                "invisible": false,
+                "hidden": false,
+                "fieldId": "bdJvQ9RWla"
+              },
+              {
+                "key": "billstatus",
+                "name": "单据状态",
+                "type": "FieldAp",
+                "id": "6=6VA7N8DY1Y",
+                "parentId": "6=6VA7N8DY1X",
+                "index": 1,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": "submit,audit",
+                "invisible": false,
+                "hidden": false,
+                "fieldId": "6q69iznvHX"
+              }
+            ]
+          },
+          {
+            "key": "tbmain",
+            "name": "工具栏",
+            "type": "MToolbarAp",
+            "id": "PbiHIUwCY6",
+            "parentId": "00305e8b000006ac",
+            "index": 1,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "bar_save",
+                "name": "保存",
+                "type": "MBarItemAp",
+                "id": "5HPUfXVVek",
+                "parentId": "PbiHIUwCY6",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              },
+              {
+                "key": "bar_submit",
+                "name": "提交",
+                "type": "MBarItemAp",
+                "id": "6=6VA7N8DXDP",
+                "parentId": "PbiHIUwCY6",
+                "index": 1,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "key": "layoutflexap1",
+            "name": "字段布局容器",
+            "type": "LayoutFlexAp",
+            "id": "6=6VA7N8DXDN",
+            "parentId": "00305e8b000006ac",
+            "index": 1,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "auditor",
+                "name": "审核人",
+                "type": "FieldAp",
+                "id": "6=6VA7N8DXDO",
+                "parentId": "6=6VA7N8DXDN",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": "submit,audit",
+                "invisible": false,
+                "hidden": false,
+                "fieldId": "GnxpBjqGJ5"
+              },
+              {
+                "key": "creator",
+                "name": "创建人",
+                "type": "FieldAp",
+                "id": "6=6VA7N8DY1Z",
+                "parentId": "6=6VA7N8DXDN",
+                "index": 1,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": "submit,audit",
+                "invisible": false,
+                "hidden": false,
+                "fieldId": "mGJPp5Qux7"
+              }
+            ]
+          }
+        ]
+      },
+      "mobListLayout": {
+        "key": "cardviewdesigner",
+        "name": "库存申请单移动列表",
+        "type": "MobileListFormAp",
+        "id": "b1fbc6f800000aac",
+        "parentId": "",
+        "index": -1,
+        "visible": "init,new,edit,view,submit,audit",
+        "lock": null,
+        "invisible": false,
+        "hidden": false,
+        "children": [
+          {
+            "key": "mobilesearch",
+            "name": "移动搜索控件",
+            "type": "MobileSearchAp",
+            "id": "mobilesearch",
+            "parentId": "b1fbc6f800000aac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false
+          },
+          {
+            "key": "mobfiltersort",
+            "name": "移动筛选排序控件",
+            "type": "MobFilterSortAp",
+            "id": "mobfiltersort",
+            "parentId": "b1fbc6f800000aac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "mobsortpanel",
+                "name": "排序项1",
+                "type": "MobSortPanelAp",
+                "id": "mobsortpanel",
+                "parentId": "mobfiltersort",
+                "index": 0,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              },
+              {
+                "key": "mobfilterpanel",
+                "name": "过滤项1",
+                "type": "MobFilterPanelAp",
+                "id": "mobfilterpanel",
+                "parentId": "mobfiltersort",
+                "index": 1,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              },
+              {
+                "key": "mobfilterpanelap1",
+                "name": "过滤项2",
+                "type": "MobFilterPanelAp",
+                "id": "6=6VA7N8DY2+",
+                "parentId": "mobfiltersort",
+                "index": 2,
+                "visible": "init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false
+              }
+            ]
+          },
+          {
+            "key": "_billlist_",
+            "name": "单据模板列表",
+            "type": "BillListAp",
+            "id": "_BillList_",
+            "parentId": "b1fbc6f800000aac",
+            "index": 0,
+            "visible": "init,new,edit,view,submit,audit",
+            "lock": null,
+            "invisible": false,
+            "hidden": false,
+            "children": [
+              {
+                "key": "cardview",
+                "name": "卡片视图",
+                "type": "ListCardViewAp",
+                "id": "cardview",
+                "parentId": "_BillList_",
+                "index": 0,
+                "visible": "default,lookup,init,new,edit,view,submit,audit",
+                "lock": null,
+                "invisible": false,
+                "hidden": false,
+                "children": [
+                  {
+                    "key": "cardviewrow",
+                    "name": "卡片视图行",
+                    "type": "CardRowPanelAp",
+                    "id": "b1fbc6f800000bac",
+                    "parentId": "cardview",
+                    "index": 0,
+                    "visible": "init,new,edit,view,submit,audit",
+                    "lock": null,
+                    "invisible": false,
+                    "hidden": false,
+                    "children": [
+                      {
+                        "key": "cardflexpanelap",
+                        "name": "卡片布局容器",
+                        "type": "CardFlexPanelAp",
+                        "id": "6=6VA7N8DXDQ",
+                        "parentId": "b1fbc6f800000bac",
+                        "index": 0,
+                        "visible": "init,new,edit,view,submit,audit",
+                        "lock": null,
+                        "invisible": false,
+                        "hidden": false,
+                        "children": [
+                          {
+                            "key": "cardlistcolumnap",
+                            "name": "单据编号",
+                            "type": "CardListColumnAp",
+                            "id": "b1fbc6f800000cac",
+                            "parentId": "6=6VA7N8DXDQ",
+                            "index": 0,
+                            "visible": "default,lookup,init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false
+                          },
+                          {
+                            "key": "cardlistcolumnap1",
+                            "name": "单据状态",
+                            "type": "CardListColumnAp",
+                            "id": "6=6VA7N8DY2/",
+                            "parentId": "6=6VA7N8DXDQ",
+                            "index": 1,
+                            "visible": "default,lookup,init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false
+                          },
+                          {
+                            "key": "cardlistcolumnap2",
+                            "name": "创建人.姓名",
+                            "type": "CardListColumnAp",
+                            "id": "6=6VA7N8DXDR",
+                            "parentId": "6=6VA7N8DXDQ",
+                            "index": 2,
+                            "visible": "default,lookup,init,new,edit,view,submit,audit",
+                            "lock": null,
+                            "invisible": false,
+                            "hidden": false
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      "listConfig": {
+        "entityId": "kdec_kcsqd",
+        "queryType": "1",
+        "pageRow": 20,
+        "hasFilter": false,
+        "multiOrder": false,
+        "selectedAll": true,
+        "multi": true,
+        "defaultOrder": true,
+        "defaultView": "",
+        "keepEntrySeqOrder": false
+      },
+      "listGridView": {
+        "id": "qingview",
+        "key": "qingview",
+        "orderAndFilter": 0
+      },
+      "listColumns": [
+        {
+          "key": "seq",
+          "listFieldId": "fseq",
+          "name": "序号",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "EntitySeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "colbillno",
+          "listFieldId": "billno",
+          "name": "单据编号",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": true,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "combolistcolumnap",
+          "listFieldId": "billstatus",
+          "name": "单据状态",
+          "columnType": "ComboListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_kdec_sqr",
+          "listFieldId": "kdec_sqr",
+          "name": "申请人",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_kdec_sqbm",
+          "listFieldId": "kdec_sqbm",
+          "name": "申请部门",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_kdec_sqrq",
+          "listFieldId": "kdec_sqrq",
+          "name": "申请日期",
+          "columnType": "DateListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_kdec_sqyt",
+          "listFieldId": "kdec_sqyt",
+          "name": "申请用途",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_kdec_bz",
+          "listFieldId": "kdec_bz",
+          "name": "备注",
+          "columnType": "ListColumnAp",
+          "order": "NotOrder",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        },
+        {
+          "key": "listcol_createtime",
+          "listFieldId": "createtime",
+          "name": "创建时间",
+          "columnType": "DateListColumnAp",
+          "order": "DESC",
+          "hyperlink": false,
+          "showTitle": true,
+          "visible": true,
+          "seqColumnType": "NotSeq",
+          "fieldTextAlign": "",
+          "autoTextWrap": false,
+          "columnOrderAndFilter": "0"
+        }
+      ],
+      "entities": [
+        {
+          "entityKey": "kdec_kcsqd",
+          "entityName": "库存申请单",
+          "entityType": "BillEntity",
+          "table": "tk_kdec_kcsqd",
+          "fields": [
+            {
+              "fieldKey": "billno",
+              "fieldName": "单据编号",
+              "fieldType": "BillNoField",
+              "required": true
+            },
+            {
+              "fieldKey": "billstatus",
+              "fieldName": "单据状态",
+              "fieldType": "BillStatusField",
+              "required": true
+            },
+            {
+              "fieldKey": "creator",
+              "fieldName": "创建人",
+              "fieldType": "CreaterField",
+              "required": false,
+              "refEntity": "bos_user"
+            },
+            {
+              "fieldKey": "modifier",
+              "fieldName": "修改人",
+              "fieldType": "ModifierField",
+              "required": false,
+              "refEntity": "bos_user"
+            },
+            {
+              "fieldKey": "auditor",
+              "fieldName": "审核人",
+              "fieldType": "UserField",
+              "required": false,
+              "refEntity": "bos_user"
+            },
+            {
+              "fieldKey": "auditdate",
+              "fieldName": "审核日期",
+              "fieldType": "DateTimeField",
+              "required": false
+            },
+            {
+              "fieldKey": "modifytime",
+              "fieldName": "修改时间",
+              "fieldType": "ModifyDateField",
+              "required": false
+            },
+            {
+              "fieldKey": "createtime",
+              "fieldName": "创建时间",
+              "fieldType": "CreateDateField",
+              "required": false
+            },
+            {
+              "fieldKey": "kdec_sqr",
+              "fieldName": "申请人",
+              "fieldType": "UserField",
+              "required": true,
+              "refEntity": "bos_user"
+            },
+            {
+              "fieldKey": "kdec_sqbm",
+              "fieldName": "申请部门",
+              "fieldType": "OrgField",
+              "required": true,
+              "refEntity": "bos_org"
+            },
+            {
+              "fieldKey": "kdec_sqrq",
+              "fieldName": "申请日期",
+              "fieldType": "DateField",
+              "required": true
+            },
+            {
+              "fieldKey": "kdec_sqyt",
+              "fieldName": "申请用途",
+              "fieldType": "TextField",
+              "required": false
+            },
+            {
+              "fieldKey": "kdec_bz",
+              "fieldName": "备注",
+              "fieldType": "TextAreaField",
+              "required": false
+            }
+          ]
+        },
+        {
+          "entityKey": "kdec_kcsqd_wlmx",
+          "entityName": "物料明细",
+          "entityType": "EntryEntity",
+          "table": "tk_kdec_kcsqd_wlmx",
+          "fields": [
+            {
+              "fieldKey": "modifierfield",
+              "fieldName": "修改人",
+              "fieldType": "ModifierField",
+              "required": false,
+              "refEntity": "bos_user"
+            },
+            {
+              "fieldKey": "modifydatefield",
+              "fieldName": "修改时间",
+              "fieldType": "ModifyDateField",
+              "required": false
+            },
+            {
+              "fieldKey": "kdec_wl",
+              "fieldName": "物料",
+              "fieldType": "MaterielField",
+              "required": true,
+              "refEntity": "bd_material"
+            },
+            {
+              "fieldKey": "kdec_ggxh",
+              "fieldName": "规格型号",
+              "fieldType": "TextField",
+              "required": false
+            },
+            {
+              "fieldKey": "kdec_jldw",
+              "fieldName": "计量单位",
+              "fieldType": "UnitField",
+              "required": false,
+              "refEntity": "bd_measureunits"
+            },
+            {
+              "fieldKey": "kdec_sqsl",
+              "fieldName": "申请数量",
+              "fieldType": "QtyField",
+              "required": true
+            },
+            {
+              "fieldKey": "kdec_xqrq",
+              "fieldName": "需求日期",
+              "fieldType": "DateField",
+              "required": false
+            },
+            {
+              "fieldKey": "kdec_mxbz",
+              "fieldName": "明细备注",
+              "fieldType": "TextAreaField",
+              "required": false
+            }
+          ]
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

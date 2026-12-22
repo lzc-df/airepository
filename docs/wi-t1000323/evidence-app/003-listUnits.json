@@ -1,0 +1,43 @@
+{
+  "command": "listUnits",
+  "selector": "kdec_kcywsys",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "6=6USTYQX6ES",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "6=6USTYQX6ES",
+          "children": [],
+          "description": "",
+          "id": "6=6USU1RPLUG",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        },
+        {
+          "bizAppId": "6=6USTYQX6ES",
+          "children": [],
+          "description": "库存管理",
+          "id": "6=6V9=N4VFJ1",
+          "isLeaf": "true",
+          "name": "库存管理",
+          "number": "kdec_kcgl",
+          "parentId": "",
+          "seq": 2,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

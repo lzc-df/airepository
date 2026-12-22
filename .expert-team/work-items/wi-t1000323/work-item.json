@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000323",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "部门预算\n\n在库存业务管理应用下开发一个部门预算统计单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40414964673937408\",\"issueCode\":\"T1000323\",\"issueTaskId\":\"40414964703297536\",\"roundKey\":\"40414964694908928\",\"issueRevision\":3,\"title\":\"部门预算\",\"description\":\"在库存业务管理应用下开发一个部门预算统计单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "request": "部门预算\n\n在库存业务管理应用下开发一个部门预算统计单\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40414964673937408\",\"issueCode\":\"T1000323\",\"issueTaskId\":\"40414964703297536\",\"roundKey\":\"40414964694908928\",\"issueRevision\":3,\"title\":\"部门预算\",\"description\":\"在库存业务管理应用下开发一个部门预算统计单\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
+  "issueId": "40414964673937408",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-21T12:34:45.511Z"
+}

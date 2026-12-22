@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "requirements": {
+      "startedAt": "2026-12-21T12:34:45.562Z",
+      "completedAt": "2026-12-21T12:43:12.946Z",
+      "durationMs": 507384
+    }
+  }
+}

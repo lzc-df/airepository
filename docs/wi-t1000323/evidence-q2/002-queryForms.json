@@ -1,0 +1,49 @@
+{
+  "command": "queryForms",
+  "selector": "库存业务",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "1T862XTD6NNI",
+        "formNumber": "mobim_business_entry",
+        "formName": "库存业务分录模板",
+        "modelType": "MobileFormModel",
+        "appId": "1FCCL7T+CPFQ",
+        "appNumber": "mobim",
+        "appName": "移动库存",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "1T5I12WRE0D+",
+        "formNumber": "mobim_busi_bill_listtpl",
+        "formName": "库存业务单据列表模板",
+        "modelType": "MobileFormModel",
+        "appId": "1FCCL7T+CPFQ",
+        "appNumber": "mobim",
+        "appName": "移动库存",
+        "cloudId": "/I7NEN/7XUFC",
+        "cloudNumber": "SCMC",
+        "cloudName": "供应链云"
+      },
+      {
+        "formId": "6=6UT+/U9YNG",
+        "formNumber": "kdec_kcywsys_apphome",
+        "formName": "库存业务管理_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "6=6USTYQX6ES",
+        "appNumber": "kdec_kcywsys",
+        "appName": "库存业务管理",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

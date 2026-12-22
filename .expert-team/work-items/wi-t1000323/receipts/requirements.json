@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:40a0caffc637b6732738c696c4ca5eac9dfe5efb0bc8ec4991bba51da5f78d89",
+  "createdAt": "2026-12-21T12:43:12.946Z",
+  "timing": {
+    "startedAt": "2026-12-21T12:34:45.562Z",
+    "completedAt": "2026-12-21T12:43:12.946Z",
+    "durationMs": 507384
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000323/部门预算统计单-PRD.md",
+      "bytes": 14450,
+      "sha256": "sha256:059aa5b69ab96cf142979ac6d13d6f6df0668d624dc181b9db4615a4a8eece35",
+      "title": "部门预算统计单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:artifact-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000323/repos/repo_8fc352649a143d4e/docs/wi-t1000323/部门预算统计单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:059aa5b69ab96cf142979ac6d13d6f6df0668d624dc181b9db4615a4a8eece35",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:0c5e4966eee11cb7e81906770bc0922c8e2e212a5e3f9edb00c1ccfbd6975fa2",
+        "revision": 1
+      }
+    }
+  ]
+}

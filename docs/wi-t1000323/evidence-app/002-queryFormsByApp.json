@@ -1,0 +1,39 @@
+{
+  "command": "queryFormsByApp",
+  "selector": "kdec_kcywsys",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "6=6UT+/U9YNG",
+        "formNumber": "kdec_kcywsys_apphome",
+        "formName": "库存业务管理_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "6=6USTYQX6ES",
+        "appNumber": "kdec_kcywsys",
+        "appName": "库存业务管理",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=6USU1RPLUG"
+      },
+      {
+        "formId": "6=6VA7IDVB18",
+        "formNumber": "kdec_kcsqd",
+        "formName": "库存申请单",
+        "modelType": "BillFormModel",
+        "appId": "6=6USTYQX6ES",
+        "appNumber": "kdec_kcywsys",
+        "appName": "库存业务管理",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=6V9=N4VFJ1"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "command": "searchBasedata",
+  "selector": "库存",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [],
+    "errorCode": "0",
+    "message": null,
+    "status": true,
+    "scope": "basedata_form_types",
+    "businessRecords": false,
+    "usageNote": "searchBasedata returns basedata form/type definitions, not business records"
+  }
+}
