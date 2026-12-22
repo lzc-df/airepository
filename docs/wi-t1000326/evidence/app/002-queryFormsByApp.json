@@ -1,0 +1,91 @@
+{
+  "command": "queryFormsByApp",
+  "selector": "kdec_tsg",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "6=6241E7E3SB",
+        "formNumber": "kdec_borrowbill",
+        "formName": "借书单",
+        "modelType": "BillFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=62081LGCBY"
+      },
+      {
+        "formId": "6=620PGUJQT7",
+        "formNumber": "kdec_librarybook",
+        "formName": "图书档案",
+        "modelType": "BaseFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=62081LGCBY"
+      },
+      {
+        "formId": "69YYGL2X7C+8",
+        "formNumber": "kdec_tsg_apphome",
+        "formName": "图书馆应用_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "69YYG=XK8UYK"
+      },
+      {
+        "formId": "6=7ACQ8Y/VIG",
+        "formNumber": "kdec_worklog",
+        "formName": "工作日志单",
+        "modelType": "BillFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=7AAIKH34C7"
+      },
+      {
+        "formId": "6=64=SGYBZ6E",
+        "formNumber": "kdec_tsg_retdlg",
+        "formName": "归还日期",
+        "modelType": "DynamicFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "69YYG=XK8UYK"
+      },
+      {
+        "formId": "6=622L54DZPO",
+        "formNumber": "kdec_libraryreader",
+        "formName": "读者档案",
+        "modelType": "BaseFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云",
+        "bizunitId": "6=62081LGCBY"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

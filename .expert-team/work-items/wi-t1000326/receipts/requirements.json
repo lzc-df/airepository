@@ -1,0 +1,53 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:7fc809d97c28fd50858229f93d203040c57e3e1a8236370cd42b1517b03137fa",
+  "createdAt": "2026-12-22T01:44:52.068Z",
+  "timing": {
+    "startedAt": "2026-12-22T01:36:51.373Z",
+    "completedAt": "2026-12-22T01:44:52.068Z",
+    "durationMs": 480695
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000326/内部采购入库单-PRD.md",
+      "bytes": 15395,
+      "sha256": "sha256:266db2cef23b984090a03b05818503a1b9cc08189b06c2bdd323a0695e55f2cc",
+      "title": "内部采购入库单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:structure-validation",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:review",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-multi-repo/tasks/wi-t1000326/repos/repo_8fc352649a143d4e/docs/wi-t1000326/内部采购入库单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:266db2cef23b984090a03b05818503a1b9cc08189b06c2bdd323a0695e55f2cc",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:0161921724b3bda94a3d70eec9e8de0b99f558cfd0f4ab29f463337327e34711",
+        "revision": 1
+      }
+    }
+  ]
+}

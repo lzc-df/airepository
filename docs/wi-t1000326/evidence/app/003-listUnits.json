@@ -1,0 +1,55 @@
+{
+  "command": "listUnits",
+  "selector": "kdec_tsg",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "bizAppId": "69YYG=S9K5ZB",
+      "errorCode": null,
+      "message": null,
+      "success": true,
+      "units": [
+        {
+          "bizAppId": "69YYG=S9K5ZB",
+          "children": [],
+          "description": "",
+          "id": "69YYG=XK8UYK",
+          "isLeaf": "0",
+          "name": "首页",
+          "number": "MainPage",
+          "parentId": "",
+          "seq": 1,
+          "unitType": null
+        },
+        {
+          "bizAppId": "69YYG=S9K5ZB",
+          "children": [],
+          "description": "图书借阅",
+          "id": "6=62081LGCBY",
+          "isLeaf": "true",
+          "name": "图书借阅",
+          "number": "tsjy",
+          "parentId": "",
+          "seq": 2,
+          "unitType": null
+        },
+        {
+          "bizAppId": "69YYG=S9K5ZB",
+          "children": [],
+          "description": "日志管理",
+          "id": "6=7AAIKH34C7",
+          "isLeaf": "true",
+          "name": "日志管理",
+          "number": "rzgl",
+          "parentId": "",
+          "seq": 3,
+          "unitType": null
+        }
+      ]
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

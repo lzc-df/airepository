@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 2,
+  "specId": "cosmic-development-spec",
+  "specRevision": 19,
+  "state": "requirements_ready",
+  "revision": 1,
+  "completedActions": [
+    "requirements"
+  ],
+  "blockers": [],
+  "scenarioId": "feature",
+  "graphRevision": 17,
+  "graphHash": "sha256:fb2014a2e8ca2a5651ae1065ad6314a311ea3e9594f39eb8b7c16f7b1a0df8f5",
+  "updatedAt": "2026-12-22T01:44:52.068Z"
+}

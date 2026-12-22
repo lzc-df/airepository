@@ -1,0 +1,15 @@
+{
+  "command": "getDevInfo",
+  "selector": "",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": {
+      "isvNumber": "kdec",
+      "standard": false
+    },
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}

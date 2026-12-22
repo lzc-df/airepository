@@ -1,0 +1,25 @@
+{
+  "command": "queryForms",
+  "selector": "图书馆",
+  "attempted": true,
+  "ok": true,
+  "result": {
+    "data": [
+      {
+        "formId": "69YYGL2X7C+8",
+        "formNumber": "kdec_tsg_apphome",
+        "formName": "图书馆应用_应用首页",
+        "modelType": "DynamicFormModel",
+        "appId": "69YYG=S9K5ZB",
+        "appNumber": "kdec_tsg",
+        "appName": "图书馆应用",
+        "cloudId": "62QE+ZZ4NH9O",
+        "cloudNumber": "kdec_showcloud",
+        "cloudName": "客户演示云"
+      }
+    ],
+    "errorCode": "0",
+    "message": null,
+    "status": true
+  }
+}
