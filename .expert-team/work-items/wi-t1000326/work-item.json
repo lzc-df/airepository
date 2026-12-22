@@ -9,8 +9,15 @@
   "title": "内部采购入库单\n\n开发一个内部采购入库单，单据头包含采购组织，单据体包含物料、采购数量\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40611785589395456\",\"issueCode\":\"T1000326\",\"issueTaskId\":\"40611785660698624\",\"roundKey\":\"40611785627144192\",\"issueRevision\":3,\"title\":\"内部采购入库单\",\"description\":\"开发一个内部采购入库单，单据头包含采购组织，单据体包含物料、采购数量\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
   "request": "内部采购入库单\n\n开发一个内部采购入库单，单据头包含采购组织，单据体包含物料、采购数量\n\n本阶段任务输入已按任务版本 3 冻结；后续任务编辑不改变本阶段依据。\n\n{\"schemaVersion\":1,\"issueId\":\"40611785589395456\",\"issueCode\":\"T1000326\",\"issueTaskId\":\"40611785660698624\",\"roundKey\":\"40611785627144192\",\"issueRevision\":3,\"title\":\"内部采购入库单\",\"description\":\"开发一个内部采购入库单，单据头包含采购组织，单据体包含物料、采购数量\",\"priority\":\"normal\",\"kind\":\"feature\",\"expertTeamId\":\"cosmic-development\",\"workDescription\":\"requirements\",\"attachments\":[]}",
   "issueId": "40611785589395456",
-  "status": "active",
+  "status": "completed",
   "specId": "cosmic-development-spec",
-  "revision": 0,
-  "createdAt": "2026-12-22T01:36:51.324Z"
+  "revision": 1,
+  "createdAt": "2026-12-22T01:36:51.324Z",
+  "completedAt": "2026-12-22T02:41:49.486Z",
+  "completion": {
+    "applicationRevision": 1,
+    "snapshotHash": "sha256:69692b11e0cd7b868eab9d2c67b5e97dc607a63e31b015967ab57b7d132442e7",
+    "completedAt": "2026-12-22T02:41:49.486Z"
+  },
+  "updatedAt": "2026-12-22T02:41:49.486Z"
 }

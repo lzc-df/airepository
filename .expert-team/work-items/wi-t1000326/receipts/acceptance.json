@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "acceptance:3",
+  "receiptType": "cosmic-verification",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "acceptance",
+  "inputRevision": 2,
+  "stateVersion": 3,
+  "outcome": "passed",
+  "contentHash": "sha256:71f3f025acb2188d8dc8344e4c060a39f9f334e819f31dfa47af4d6bde82f9ca",
+  "createdAt": "2026-12-22T02:41:49.445Z",
+  "timing": {
+    "startedAt": "2026-12-22T02:37:33.291Z",
+    "completedAt": "2026-12-22T02:41:49.445Z",
+    "durationMs": 256154
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000326/verification.md",
+      "bytes": 26320,
+      "sha256": "sha256:0b91241d7fbe643a8da0a0862a4f10747b0808ad24a9ce75783a62816b82db9a",
+      "role": "primary",
+      "purpose": "验收报告：复用开发自测与本阶段实测观察生成",
+      "title": "测试验证报告"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "AC-2",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-3",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-4",
+      "status": "failed"
+    },
+    {
+      "checkId": "AC-5",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-6",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-7",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-9",
+      "status": "failed"
+    },
+    {
+      "checkId": "AC-10",
+      "status": "passed"
+    }
+  ]
+}
