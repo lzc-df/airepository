@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "requirements:1",
+  "receiptType": "cosmic-requirements",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "requirements",
+  "inputRevision": 0,
+  "stateVersion": 1,
+  "outcome": "passed",
+  "contentHash": "sha256:f9bffa62d714cabf9caea59dc7b6338d28753ad6c533e823f4d42606c94922cb",
+  "createdAt": "2026-12-23T09:57:32.305Z",
+  "timing": {
+    "startedAt": "2026-12-23T09:42:20.348Z",
+    "completedAt": "2026-12-23T09:57:32.305Z",
+    "durationMs": 911957
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000296/requirements/调休申请单-PRD.md",
+      "bytes": 10206,
+      "sha256": "sha256:73b6d8811731c10b06e583765992ba6e5bd4aea5032e26b2734c8b5195559fd9",
+      "title": "调休申请单"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "requirements:structure",
+      "status": "passed"
+    },
+    {
+      "checkId": "requirements:clarification",
+      "status": "passed",
+      "readiness": {
+        "mode": "document",
+        "files": [
+          {
+            "path": "/Users/kingdee/project/cosmicbuild/code/showcloud/kdec-ierp8-showcloud-showapp/.lingee-task-worktrees/wi-t1000296/docs/wi-t1000296/requirements/调休申请单-PRD.md",
+            "mode": "document",
+            "semanticHash": "sha256:73b6d8811731c10b06e583765992ba6e5bd4aea5032e26b2734c8b5195559fd9",
+            "revision": 1
+          }
+        ],
+        "semanticHash": "sha256:eb8a524627408aee2c7b4b434988f43ec49d2767ac5afe8a59a2e162dff95774",
+        "revision": 1
+      }
+    }
+  ]
+}

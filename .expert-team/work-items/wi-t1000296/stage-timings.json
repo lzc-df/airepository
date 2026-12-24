@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "stages": {
+    "requirements": {
+      "startedAt": "2026-12-23T09:42:20.348Z",
+      "completedAt": "2026-12-23T09:57:32.305Z",
+      "durationMs": 911957
+    },
+    "app-build": {
+      "startedAt": "2026-12-23T11:28:49.508Z",
+      "completedAt": "2026-12-23T12:09:08.078Z",
+      "durationMs": 2418570
+    }
+  }
+}

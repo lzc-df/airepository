@@ -1,0 +1,17 @@
+{
+  "version": 1,
+  "sessions": {
+    "ses_d5db849d7ffeU2xJL4u3m434yr": {
+      "sessionId": "ses_d5db849d7ffeU2xJL4u3m434yr",
+      "executionStageIds": [
+        "requirements"
+      ]
+    },
+    "ses_d5d56cb5cffeG6Nmo65A91hrRd": {
+      "sessionId": "ses_d5d56cb5cffeG6Nmo65A91hrRd",
+      "executionStageIds": [
+        "app-build"
+      ]
+    }
+  }
+}

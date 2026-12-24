@@ -1,0 +1,60 @@
+{
+  "schemaVersion": 2,
+  "receiptId": "app-build:2",
+  "receiptType": "cosmic-app-build",
+  "specId": "cosmic-development-spec",
+  "graphRevision": 17,
+  "actionId": "app-build",
+  "inputRevision": 1,
+  "stateVersion": 2,
+  "outcome": "passed",
+  "contentHash": "sha256:7d441fba77aecb52b6f5d922104c17e1b757c35c6cf3aa680e86f08398bfdb76",
+  "createdAt": "2026-12-23T12:09:08.078Z",
+  "timing": {
+    "startedAt": "2026-12-23T11:28:49.508Z",
+    "completedAt": "2026-12-23T12:09:08.078Z",
+    "durationMs": 2418570
+  },
+  "artifacts": [
+    {
+      "path": "docs/wi-t1000296/app-build/delivery-summary.md",
+      "bytes": 4982,
+      "sha256": "sha256:5307457ccb4e203eda96a44141874edd0231bf6ecb8e3b9c84ba3c00641d27d4",
+      "title": "图书馆应用 — 开发摘要"
+    }
+  ],
+  "verification": [
+    {
+      "checkId": "AC-1",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-2",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-3",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-4",
+      "status": "passed"
+    },
+    {
+      "checkId": "AC-5",
+      "status": "not-run"
+    },
+    {
+      "checkId": "AC-6",
+      "status": "not-run"
+    },
+    {
+      "checkId": "AC-7",
+      "status": "not-run"
+    },
+    {
+      "checkId": "AC-8",
+      "status": "blocked"
+    }
+  ]
+}

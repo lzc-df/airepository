@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 2,
+  "decisionId": "domain-selection:cosmic-development:64ee2186f1b9",
+  "teamId": "cosmic-development",
+  "domainPack": {
+    "id": "cosmic-development",
+    "revision": 16
+  },
+  "spec": {
+    "id": "cosmic-development-spec",
+    "revision": 19
+  },
+  "policy": {
+    "id": "cosmic-development",
+    "revision": 6
+  },
+  "source": "user",
+  "inputHash": "sha256:64ee2186f1b9f5e8f7fdace40bf2ac455acc37c7f02637b19862083fc545bd0f",
+  "createdAt": "2026-12-23T09:42:20.267Z"
+}

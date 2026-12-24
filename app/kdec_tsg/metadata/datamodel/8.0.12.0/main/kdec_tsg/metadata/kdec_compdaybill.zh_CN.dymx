@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<DeployMetadata>
+  <MasterId>6=DJQ15+M8TB</MasterId>
+  <Id>6=DJQ15+M8TB</Id>
+  <DesignMetas>
+    <DesignFormMetaL>
+      <Number>kdec_compdaybill</Number>
+      <PkId>6=DJUM5XG+Y7</PkId>
+      <DataXml>
+        <FormMetadata/>
+      </DataXml>
+      <Name>调休申请单</Name>
+      <Id>6=DJQ15+M8TB</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignFormMetaL>
+    <DesignEntityMetaL>
+      <Number>kdec_compdaybill</Number>
+      <PkId>6=DJUM9Q4/5+</PkId>
+      <DataXml>
+        <EntityMetadata/>
+      </DataXml>
+      <Name>调休申请单</Name>
+      <Id>6=DJQ15+M8TB</Id>
+      <LocaleId>zh_CN</LocaleId>
+    </DesignEntityMetaL>
+  </DesignMetas>
+  <Version>1798026200803</Version>
+  <BOSVersion>1.0</BOSVersion>
+</DeployMetadata>

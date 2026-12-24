@@ -1,0 +1,16 @@
+{
+  "workItemId": "wi-t1000296",
+  "applicationId": "application",
+  "applicationBaseline": {
+    "revision": 0,
+    "snapshotHash": null
+  },
+  "workItemType": "initial-build",
+  "title": "调休申请单",
+  "request": "调休申请单\n\n在“图书馆应用”这个应用下开发一个调休申请单，包含调休人，调休时间",
+  "issueId": "41096371914149888",
+  "status": "active",
+  "specId": "cosmic-development-spec",
+  "revision": 0,
+  "createdAt": "2026-12-23T09:42:20.286Z"
+}
